@@ -1,0 +1,238 @@
+﻿<!DOCTYPE html>
+<html lang="it" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Risultato Finale e Cronoprogramma | Riforma FIGC 2026</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- File CSS esterno unificato -->
+    <link rel="stylesheet" href="style.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        figc: {
+                            blue: '#003399',
+                            dark: '#0B1D3A',
+                            light: '#F4F7FB',
+                            accent: '#0066CC',
+                            gold: '#C5A059',
+                            goldLight: '#E6D5B8'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- MathJax per LaTeX (Formule formali) - CONFIGURAZIONE NECESSARIA -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+
+    <!-- Script Lightbox Immagini -->
+    <script>
+    document.addEventListener("DOMContentLoaded", function() {
+        const modal = document.createElement('div');
+        modal.className = 'image-lightbox-modal';
+        const modalImg = document.createElement('img');
+        modal.appendChild(modalImg);
+        document.body.appendChild(modal);
+
+        const images = document.querySelectorAll('main img');
+
+        images.forEach(img => {
+            img.addEventListener('click', function() {
+                modal.style.display = 'flex';
+                modalImg.src = this.src;
+                document.body.style.overflow = 'hidden';
+            });
+        });
+
+        modal.addEventListener('click', function() {
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        });
+    });
+    </script>
+</head>
+<body class="bg-figc-light text-slate-800 font-sans antialiased">
+
+    <!-- HEADER DINAMICO -->
+    <div id="site-header"></div>
+
+    <!-- Hero della Pagina -->
+    <section class="bg-gradient-to-r from-figc-dark via-figc-blue to-blue-900 text-white py-16 border-b-4 border-figc-gold">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="text-xs font-bold uppercase tracking-widest text-figc-gold mb-3 block">Capitolo 10 &bull; Conclusioni e Roadmap</span>
+            <h1 class="text-3xl sm:text-5xl font-800 tracking-tight mb-4">Risultato Finale e Cronoprogramma di Attuazione</h1>
+            <p class="text-slate-200 text-base sm:text-lg font-light max-w-2xl mx-auto">
+                La chiusura della filiera formativa integrata e la roadmap strategica per l'implementazione della riforma.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contenuto Principale -->
+    <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-16">
+        
+        <!-- 10. Risultato Finale: Un Sistema Industriale Integrato -->
+        <section class="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-slate-200 space-y-8">
+            <div>
+                <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-2">Capitolo 10</span>
+                <h2 class="text-2xl sm:text-3xl font-800 text-figc-dark mb-6">Risultato Finale: Un Sistema Industriale Integrato</h2>
+                <p class="text-slate-600 font-light mb-6">
+                    La riforma chiude il cerchio della filiera formativa attraverso quattro stadi interconnessi:
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-2">
+                    <span class="font-bold text-figc-blue text-sm block">1. Base</span>
+                    <p class="text-xs text-slate-600 font-light leading-relaxed">Il gioco spontaneo negli Hub di quartiere scopre e alimenta il talento.</p>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-2">
+                    <span class="font-bold text-figc-blue text-sm block">2. Sviluppo</span>
+                    <p class="text-xs text-slate-600 font-light leading-relaxed">Le Scuole Calcio affiliate e i Vivai Certificati standardizzano la qualità formativa.</p>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-2">
+                    <span class="font-bold text-figc-blue text-sm block">3. Élite</span>
+                    <p class="text-xs text-slate-600 font-light leading-relaxed">I Centri Federali perfezionano i profili ad alto potenziale su scala nazionale.</p>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-2">
+                    <span class="font-bold text-figc-blue text-sm block">4. Professionismo</span>
+                    <p class="text-xs text-slate-600 font-light leading-relaxed">La sostenibilità economica e gli incentivi sui diritti TV garantiscono l'esordio e la valorizzazione.</p>
+                </div>
+            </div>
+
+            <!-- Box Citazione Finale -->
+            <div class="bg-gradient-to-r from-blue-50 to-indigo-50/40 border-l-4 border-figc-gold p-6 rounded-r-2xl shadow-sm space-y-2">
+                <p class="text-xs font-bold text-figc-gold uppercase tracking-wider">Visione Strategica</p>
+                <p class="text-figc-dark font-semibold text-sm sm:text-base leading-relaxed">
+                    «Il talento non deve più essere un'eccezione geografica o statistica, ma il prodotto prevedibile di un sistema d'eccellenza.»
+                </p>
+            </div>
+        </section>
+
+                <!-- Figura 1 -->
+        <div class="my-6 overflow-hidden rounded-2xl border border-slate-200 shadow-sm bg-slate-100 flex flex-col items-center">
+                <img src="img/SistemaIndustrialeIntegrato.png" alt="Il Sistema delle Licenze Nazionali di Qualità (La Piramide dei Campionati)" class="w-full max-h-[500px] object-contain hover:scale-105 transition duration-500">
+                    <div class="w-full bg-slate-50 p-3 text-xs text-slate-500 text-center border-t border-slate-100 italic">
+                        <span class="text-figc-blue font-bold">Figura 1.</span>  Sistema Industriale Integrato. (Immagine generata con AI)
+                    </div>
+        </div>
+
+
+        <!-- 14. Cronoprogramma di Attuazione (Timeline) -->
+        <section class="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-slate-200 space-y-8">
+            <div>
+                <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-2">Capitolo 11 &bull; Cronoprogramma</span>
+                <h2 class="text-2xl sm:text-3xl font-800 text-figc-dark mb-4">Cronoprogramma di Attuazione (Timeline)</h2>
+                <p class="text-slate-600 font-light mb-8">
+                    L'implementazione della riforma segue una progressione strategica volta a garantire la sostenibilità operativa e finanziaria del sistema.
+                </p>
+            </div>
+
+            <div class="space-y-8">
+                <!-- Fase 1 -->
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-4">
+                    <div class="flex items-center justify-between border-b border-slate-200 pb-3">
+                        <span class="font-bold text-figc-blue text-sm sm:text-base">Fase 1: Standardizzazione e Progettazione</span>
+                        <span class="bg-figc-blue/10 text-figc-blue text-xs font-bold px-3 py-1 rounded-full">Anno 1</span>
+                    </div>
+                    <ul class="text-xs sm:text-sm text-slate-600 font-light space-y-3">
+                        <li class="flex items-start gap-2">
+                            <span class="text-figc-gold font-bold">&bull;</span>
+                            <div><strong>Protocolli Tecnici:</strong> Avvio immediato della metodologia nazionale standardizzata per tutte le scuole calcio. Gli allenatori iniziano a operare come ottimizzatori di protocolli validati dal Comitato di Esperti.</div>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-figc-gold font-bold">&bull;</span>
+                            <div><strong>Pianificazione Infrastrutturale:</strong> Inizio delle analisi territoriali e della strategia "Brownfield" per l'individuazione degli Hub federali. Valutazione delle soluzioni logistiche e delle strutture idonee alla riqualificazione.</div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Fase 2 -->
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-4">
+                    <div class="flex items-center justify-between border-b border-slate-200 pb-3">
+                        <span class="font-bold text-figc-blue text-sm sm:text-base">Fase 2: Integrazione Sistemica</span>
+                        <span class="bg-figc-blue/10 text-figc-blue text-xs font-bold px-3 py-1 rounded-full">Anni 2-4</span>
+                    </div>
+                    <ul class="text-xs sm:text-sm text-slate-600 font-light space-y-3">
+                        <li class="flex items-start gap-2">
+                            <span class="text-figc-gold font-bold">&bull;</span>
+                            <div><strong>Licenze di Qualità:</strong> Introduzione graduale dell'obbligatorietà dei vivai certificati e del sistema di affiliazione verticale tra scuole calcio e club professionistici.</div>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-figc-gold font-bold">&bull;</span>
+                            <div><strong>Regolazione Finanziaria:</strong> Implementazione progressiva del sistema Salary Cap Soft (Parametro LCPD) e della nuova ripartizione dei diritti audiovisivi basata sul Talent Index.</div>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-figc-gold font-bold">&bull;</span>
+                            <div><strong>Monitoraggio:</strong> Attivazione del Profilo Digitale Unificato per la tracciabilità del talento su scala nazionale.</div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Fase 3 -->
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-4">
+                    <div class="flex items-center justify-between border-b border-slate-200 pb-3">
+                        <span class="font-bold text-figc-blue text-sm sm:text-base">Fase 3: Operatività d'Élite</span>
+                        <span class="bg-figc-blue/10 text-figc-blue text-xs font-bold px-3 py-1 rounded-full">Anno 5+</span>
+                    </div>
+                    <ul class="text-xs sm:text-sm text-slate-600 font-light space-y-3">
+                        <li class="flex items-start gap-2">
+                            <span class="text-figc-gold font-bold">&bull;</span>
+                            <div><strong>Rete Nazionale Centri Federali (RNCF):</strong> Completamento e attivazione definitiva dei 15 Hub Federali di Eccellenza.</div>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-figc-gold font-bold">&bull;</span>
+                            <div><strong>A regime:</strong> Gli Hub diventano pienamente operativi come vertice della filiera formativa. In caso di criticità economiche o ritardi strutturali, l'attivazione potrà procedere per moduli prioritari, garantendo comunque la funzione di "Community Asset" per il territorio.</div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Navigazione tra le pagine -->
+        <div class="mt-12 flex justify-between items-center">
+            <a href="infrastrutture-base.html" class="text-sm font-semibold text-figc-blue hover:underline">
+                &larr; 9. Infrastrutture e Territorio
+            </a>
+            <a href="index.html" class="bg-figc-blue hover:bg-blue-800 text-white px-6 py-3 rounded-xl text-sm font-semibold transition shadow-md border-b-2 border-figc-gold">
+                Torna alla Home &rarr;
+            </a>
+        </div>
+
+    </main>
+
+    <!-- FOOTER DINAMICO -->
+    <div id="site-footer"></div>
+
+    <!-- Script di caricamento componenti -->
+    <script>
+        const cacheBuster = '?v=' + new Date().getTime();
+        fetch('header.html' + cacheBuster)
+            .then(response => response.text())
+            .then(data => { document.getElementById('site-header').innerHTML = data; });
+
+        fetch('footer.html' + cacheBuster)
+            .then(response => response.text())
+            .then(data => { document.getElementById('site-footer').innerHTML = data; });
+    </script>
+
+</body>
+</html>

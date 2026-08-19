@@ -1,0 +1,72 @@
+<!-- Top Bar Istituzionale -->
+<div class="bg-figc-dark text-slate-300 text-xs py-2 border-b-2 border-figc-gold">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+        <span class="font-semibold text-white tracking-wider uppercase">FIGC - Riforma Strategica 2026</span>
+        <a href="contatti.html" class="hover:text-figc-gold transition">Contatti</a>
+    </div>
+</div>
+
+<!-- Header / Navbar -->
+<header class="static lg:sticky top-0 z-50 bg-white border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 lg:py-0 lg:h-20 flex flex-col lg:flex-row lg:items-center lg:justify-between">
+        
+        <!-- Logo -->
+        <div class="flex items-center space-x-3 w-full lg:w-auto mb-4 lg:mb-0">
+            <a href="index.html" class="w-10 h-10 bg-figc-blue rounded-lg flex items-center justify-center text-white font-black text-xl shadow-md border border-figc-gold shrink-0">I</a>
+            <div>
+                <span class="text-xl font-800 tracking-tight text-figc-dark block leading-none">RIVOLUZIONE CALCIO</span>
+                <span class="text-xs font-semibold text-figc-gold tracking-widest uppercase">Riforma Strutturale</span>
+            </div>
+        </div>
+
+        <!-- Navigazione Desktop -->
+        <nav class="hidden lg:flex items-center space-x-6 text-sm font-semibold text-slate-600">
+            <a href="index.html" class="hover:text-figc-blue transition">Home</a>
+            
+            <div class="relative group">
+                <button class="flex items-center space-x-1 hover:text-figc-blue transition py-2 focus:outline-none">
+                    <span>Capitoli Riforma</span>
+                    <svg class="w-4 h-4 text-slate-400 group-hover:rotate-180 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </button>
+                
+                <div class="absolute left-0 mt-1 w-72 bg-white border border-slate-200 rounded-xl shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 transform origin-top-left py-2 z-50">
+                    <a href="analisi-contesto.html" class="block px-4 py-2.5 text-xs text-slate-700 hover:bg-slate-50 hover:text-figc-blue transition">1. Analisi di Contesto</a>
+                    <a href="obiettivo-strategico.html" class="block px-4 py-2.5 text-xs text-slate-700 hover:bg-slate-50 hover:text-figc-blue transition">2. Obiettivo Strategico</a>
+                    <a href="riforma-modello-allenamento.html" class="block px-4 py-2.5 text-xs text-slate-700 hover:bg-slate-50 hover:text-figc-blue transition">3. Riforma del Modello di Allenamento</a>
+                    <a href="vivai-obbligatori.html" class="block px-4 py-2.5 text-xs text-slate-700 hover:bg-slate-50 hover:text-figc-blue transition">4. Vivai Obbligatori, Licenze e Scienza</a>
+                    <a href="evoluzione-culturale.html" class="block px-4 py-2.5 text-xs text-slate-700 hover:bg-slate-50 hover:text-figc-blue transition">5. Evoluzione Culturale</a>
+                    <a href="rete-centri-federali.html" class="block px-4 py-2.5 text-xs text-slate-700 hover:bg-slate-50 hover:text-figc-blue transition">6. Rete Centri Federali Nazionali</a>
+                    <a href="sostenibilità-economica.html" class="block px-4 py-2.5 text-xs text-slate-700 hover:bg-slate-50 hover:text-figc-blue transition">7. Sostenibilità Economica</a>
+                    <a href="diritti-televisivi.html" class="block px-4 py-2.5 text-xs text-slate-700 hover:bg-slate-50 hover:text-figc-blue transition">8. Diritti Televisivi</a>
+                    <a href="infrastrutture-base.html" class="block px-4 py-2.5 text-xs text-slate-700 hover:bg-slate-50 hover:text-figc-blue transition">9. Funzione Sociale</a>
+                    <a href="finale.html" class="block px-4 py-2.5 text-xs text-slate-700 hover:bg-slate-50 hover:text-figc-blue transition border-t border-slate-100 font-bold text-figc-blue">10. Risultato Finale</a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Navigazione Mobile con Select NATIVA (A prova di bomba) -->
+        <div class="flex lg:hidden relative w-full group mt-1">
+            <select onchange="if(this.value) window.location.href=this.value" class="w-full bg-figc-dark text-white text-sm font-bold tracking-wider uppercase py-4 pl-5 pr-12 rounded-xl shadow-lg focus:outline-none focus:ring-2 focus:ring-figc-gold appearance-none cursor-pointer border border-figc-blue/30 transition-all">
+                <option value="" disabled selected>&#9776; I CAPITOLI</option>
+                <option value="index.html">Home</option>
+                <option value="analisi-contesto.html">1. Analisi di Contesto</option>
+                <option value="obiettivo-strategico.html">2. Obiettivo Strategico</option>
+                <option value="riforma-modello-allenamento.html">3. Riforma del Modello di Allenamento</option>
+                <option value="vivai-obbligatori.html">4. Vivai Obbligatori, Licenze e Scienza</option>
+                <option value="evoluzione-culturale.html">5. Evoluzione Culturale</option>
+                <option value="rete-centri-federali.html">6. Rete Centri Federali Nazionali</option>
+                <option value="sostenibilità-economica.html">7. Sostenibilità Economica</option>
+                <option value="diritti-televisivi.html">8. Diritti Televisivi</option>
+                <option value="infrastrutture-base.html">9. Funzione Sociale</option>
+                <option value="finale.html">10. Risultato Finale</option>
+            </select>
+            <!-- Icona freccina dorata per la select -->
+            <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-5 text-figc-gold transition-colors">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"></path></svg>
+            </div>
+        </div>
+
+    </div>
+</header>

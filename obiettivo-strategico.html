@@ -1,0 +1,298 @@
+﻿<!DOCTYPE html>
+<html lang="it" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obiettivo Strategico & Analisi Critica | Riforma FIGC 2026</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- File CSS esterno unificato -->
+    <link rel="stylesheet" href="style.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        figc: {
+                            blue: '#003399',
+                            dark: '#0B1D3A',
+                            light: '#F4F7FB',
+                            accent: '#0066CC',
+                            gold: '#C5A059',
+                            goldLight: '#E6D5B8'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <script>
+    document.addEventListener("DOMContentLoaded", function() {
+        // Crea il modale HTML per il lightbox se non esiste già
+        const modal = document.createElement('div');
+        modal.className = 'image-lightbox-modal';
+        const modalImg = document.createElement('img');
+        modal.appendChild(modalImg);
+        document.body.appendChild(modal);
+
+        // Seleziona tutte le immagini dentro il tag <main>
+        const images = document.querySelectorAll('main img');
+
+        images.forEach(img => {
+            img.addEventListener('click', function() {
+                modal.style.display = 'flex';
+                modalImg.src = this.src;
+                document.body.style.overflow = 'hidden'; // Blocca lo scroll della pagina sotto
+            });
+        });
+
+        // Chiude il modale al click ovunque sullo sfondo scuro o sull'immagine
+        modal.addEventListener('click', function() {
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto'; // Ripristina lo scroll
+        });
+    });
+    </script>
+</head>
+<body class="bg-figc-light text-slate-800 font-sans antialiased">
+
+    <!-- HEADER DINAMICO -->
+    <div id="site-header"></div>
+
+    <!-- Hero della Pagina -->
+    <section class="bg-gradient-to-r from-figc-dark via-figc-blue to-blue-900 text-white py-16 border-b-4 border-figc-gold">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="text-xs font-bold uppercase tracking-widest text-figc-gold mb-3 block">Capitolo 2 &bull; Documento Ufficiale</span>
+            <h1 class="text-3xl sm:text-5xl font-800 tracking-tight mb-4">Obiettivo Strategico</h1>
+            <p class="text-slate-200 text-base sm:text-lg font-light max-w-2xl mx-auto">
+                Dall’Artigianato all’Industria del Talento: analisi clinica e strutturale del calcio italiano.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contenuto Principale -->
+    <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        
+        <div class="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-slate-200 space-y-12">
+            
+            <!-- Sezione 2.1 -->
+            <div>
+                <h2 class="text-2xl font-800 text-figc-dark mb-4 border-l-4 border-figc-gold pl-4">2. Obiettivo Strategico: Dall’Artigianato all’Industria del Talento</h2>
+                
+                <!-- Obiettivo dichiarato -->
+                <div class="bg-blue-50/60 border-l-4 border-orange-500 p-6 rounded-r-2xl my-6">
+                    <p class="text-figc-dark font-semibold text-sm sm:text-base leading-relaxed">
+                        Trasformare il sistema italiano da modello frammentato a sistema integrato e standardizzato di sviluppo del talento.
+                    </p>
+                </div>
+                
+                <p class="text-slate-600 leading-relaxed mb-6">
+                    L’attuale modello italiano è caratterizzato da una discontinuità operativa. La crescita di un atleta è oggi un evento stocastico (casuale), legato alle competenze del singolo allenatore o alla lungimiranza del singolo club.
+                </p>
+                
+                <p class="text-slate-600 leading-relaxed mb-6">
+                    Questa frammentazione strutturale è ben visibile nell'analisi della provenienza dei giocatori della Nazionale italiana. Guardando i dati, scopriamo che la stragrande maggioranza dei convocati proviene storicamente dalle stesse, limitate aree geografiche. Come supportato dall'analisi dei convocati per regione (dati Transfermarkt), si nota un'enorme concentrazione di eccellenze territoriali in poche regioni del Centro-Nord, con numeri trascurabili in vaste aree del territorio nazionale. Questo gap storico conferma che i vivai di eccellenza sono pochi e non diffusi in modo omogeneo.
+                </p>
+
+                <!-- Figura 1 -->
+                <div class="my-6 overflow-hidden rounded-2xl border border-slate-200 shadow-sm bg-slate-100 flex flex-col items-center">
+                    <img src="img/ConvocatiRegione.png" alt="Mappa e distribuzione territoriale convocati" class="w-full max-h-[500px] object-contain hover:scale-105 transition duration-500">
+                    <div class="w-full bg-slate-50 p-3 text-xs text-slate-500 text-center border-t border-slate-100 italic">
+                        <span class="text-figc-blue font-bold">Figura 1.</span> Convocati in Nazionale per Regione: concentrazione territoriale e divario strutturale.
+                    </div>
+                </div>
+
+                <p class="text-slate-600 leading-relaxed mb-4">
+                    Quindi l’attuale modello italiano di sviluppo del talento è caratterizzato da una forte frammentazione operativa. I settori giovanili, pur diffusi capillarmente, operano secondo logiche autonome, senza un quadro metodologico condiviso e senza un sistema di controllo realmente efficace.
+                </p>
+
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl my-6">
+                    <h3 class="text-base font-bold text-figc-dark mb-3">Questa configurazione produce un effetto sistemico:</h3>
+                    
+                    <!-- Problema -->
+                    <div class="bg-blue-50/60 border-l-4 border-orange-500 p-6 rounded-r-2xl my-6">
+                        <p class="text-figc-dark font-semibold text-sm sm:text-base leading-relaxed">
+                            il talento non viene sviluppato in modo prevedibile, ma dipende dal contesto specifico in cui il giocatore si forma.
+                        </p>
+                    </div>
+
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">L’assenza di una metodologia nazionale condivisa comporta:</h4>
+                    <ul class="space-y-2 text-slate-700 text-sm mb-4">
+                        <li class="flex items-center"><span class="w-1.5 h-1.5 rounded-full bg-figc-gold mr-3"></span> Allenamenti non coerenti tra loro</li>
+                        <li class="flex items-center"><span class="w-1.5 h-1.5 rounded-full bg-figc-gold mr-3"></span> Sviluppo tecnico disomogeneo</li>
+                        <li class="flex items-center"><span class="w-1.5 h-1.5 rounded-full bg-figc-gold mr-3"></span> Mancanza di progressione strutturata</li>
+                    </ul>
+
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Il risultato è un sistema in cui:</h4>
+                    <ul class="space-y-2 text-slate-700 text-sm">
+                        <li class="flex items-center"><span class="w-1.5 h-1.5 rounded-full bg-orange-500 mr-3"></span> Alcuni giocatori sviluppano competenze avanzate</li>
+                        <li class="flex items-center"><span class="w-1.5 h-1.5 rounded-full bg-orange-500 mr-3"></span> Altri presentano lacune fondamentali anche in età avanzata</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Sezione Analisi Critica del Sistema -->
+            <div class="border-t border-slate-100 pt-10">
+                <h2 class="text-2xl font-800 text-figc-dark mb-4 border-l-4 border-figc-gold pl-4">Analisi Critica del Sistema: Lo Stato di Salute del Calcio Italiano</h2>
+                <p class="text-slate-600 leading-relaxed mb-6 font-semibold">
+                    I dati sul nostro campionato sono impietosi.
+                </p>
+
+                <div class="space-y-6">
+                    <!-- Età media -->
+                    <div class="bg-white border border-slate-200 p-6 rounded-2xl shadow-sm">
+                        <h3 class="font-bold text-figc-dark text-lg mb-2">Età media e impiego dei calciatori</h3>
+                        <div class="text-slate-600 text-sm leading-relaxed mb-3">
+                            <p class="mb-4">
+                                La Serie A continua ad essere uno dei campionati più longevi d'Europa, con un'età media dei giocatori di 27 anni, l'ottavo campionato più longevo del continente, secondo nei top 5 campionati: Inghilterra (26,6), Spagna (27,4), Italia (27), Germania (26,6), e Francia (26,1), un dato che di per sé non preoccupa. 
+                            </p>
+                            
+                            <!-- Figura 2 -->
+                            <div class="my-6 overflow-hidden rounded-2xl border border-slate-200 shadow-sm bg-slate-100 flex flex-col items-center">
+                                <img src="img/etamedia.png" alt="Tabella Età media e impiego dei calciatori" class="w-full max-h-[500px] object-contain hover:scale-105 transition duration-500">
+                                <div class="w-full bg-slate-50 p-3 text-xs text-slate-500 text-center border-t border-slate-100 italic">
+                                    <span class="text-figc-blue font-bold">Figura 2.</span> Confronto età media tra i principali campionati internazionali.
+                                </div>
+                            </div>
+                            <span class="text-xs text-slate-400 block mt-1">(Fonte: Osservatorio calcistico CIES)</span>
+                        </div>
+                    </div>
+
+                    <!-- Giocatori stranieri -->
+                    <div class="bg-white border border-slate-200 p-6 rounded-2xl shadow-sm">
+                        <h3 class="font-bold text-figc-dark text-lg mb-2">La percentuale di giocatori stranieri in campo</h3>
+                        <div class="text-slate-600 text-sm leading-relaxed mb-3">
+                            <p class="mb-4">
+                                Ciò che deve far riflettere è la percentuale di giocatori stranieri in campo: nell'attuale stagione di Serie A, i giocatori non eleggibili per la nazionale italiana hanno disputato il 67,9% dei minuti totali. Si tratta del sesto peggior dato in Europa. A confronto con i top 5 campionati: Inghilterra (69,6%), Italia (67,9%), Germania (54,7%), Francia (48,3%), Spagna (39,6%).
+                            </p>
+                                        
+                            <!-- Figura 3 -->
+                            <div class="my-6 overflow-hidden rounded-2xl border border-slate-200 shadow-sm bg-slate-100 flex flex-col items-center">
+                                <img src="img/minutistranieri.png" alt="Tabella - La percentuale di giocatori stranieri in campo" class="w-full max-h-[500px] object-contain hover:scale-105 transition duration-500">
+                                <div class="w-full bg-slate-50 p-3 text-xs text-slate-500 text-center border-t border-slate-100 italic">
+                                    <span class="text-figc-blue font-bold">Figura 3.</span> Confronto percentuale giocatori stranieri tra i principali campionati internazionali.
+                                </div>
+                            </div>
+                            <span class="text-xs text-slate-400 block mt-1">(Fonte: Osservatorio Calcio CIES)</span>
+                        </div>
+                    </div>
+
+                    <!-- Fallimento economico vivai -->
+                    <div class="bg-white border border-slate-200 p-6 rounded-2xl shadow-sm">
+                        <h3 class="font-bold text-figc-dark text-lg mb-2">Il fallimento economico dei vivai e delle accademie</h3>
+                        <div class="text-slate-600 text-sm leading-relaxed mb-3">
+                            <p class="mb-4">
+                                <strong>Investimenti nello sviluppo giovanile a livello nazionale:</strong> l'Italia si colloca all'ultimo posto – dietro Francia, Spagna, Portogallo, Paesi Bassi, Inghilterra e Germania, in quest'ordine – per ricavi totali generati nell'ultimo decennio dalle cessioni internazionali di giocatori formatisi nel vivaio.
+                            </p>
+                            
+                            <!-- Figura 4 -->
+                            <div class="my-6 overflow-hidden rounded-2xl border border-slate-200 shadow-sm bg-slate-100 flex flex-col items-center">
+                                <img src="img/ValoreVivai.png" alt="Tabella - Prodotto di formazione internazionale 2016-2025" class="w-full max-h-[500px] object-contain hover:scale-105 transition duration-500">
+                                <div class="w-full bg-slate-50 p-3 text-xs text-slate-500 text-center border-t border-slate-100 italic">
+                                    <span class="text-figc-blue font-bold">Figura 4.</span> Prodotto di formazione internazionale 2016-2025
+                                </div>
+                            </div>
+                            <span class="text-xs text-slate-400 block mt-1">(Fonte: Osservatorio calcistico CIES)</span>
+                        </div>
+                    </div>
+
+                    <!-- Club e Squadre Riserve -->
+                    <div class="bg-white border border-slate-200 p-6 rounded-2xl shadow-sm">
+                        <div class="text-slate-600 text-sm leading-relaxed">
+                            <p class="mb-4">
+                                <strong>Investimenti nello sviluppo dei giovani a livello di club:</strong> tra le prime 50 accademie giovanili al mondo per fatturato decennale derivante dalla vendita di giocatori cresciuti nel vivaio, solo due sono italiane (Atalanta e Juventus), mentre l'Inter si posiziona al 53° posto. Non è forse un caso che tre di queste siano anche le quattro squadre italiane con una squadra riserve, la cui introduzione è stata a lungo osteggiata nel nostro sistema.
+                            </p>
+                        
+                            <!-- Figura 5 con scorrimento (Scrollbar) -->
+                            <div class="my-6">
+                                <div class="overflow-auto max-h-[500px] rounded-2xl border border-slate-200 shadow-sm bg-slate-50 p-2 custom-scroll">
+                                    <img src="img/GuadagnoVivai.png" alt="Tabella - Ricavi derivanti dal trasferimento di giocatori formati dal club negli ultimi dieci anni" class="min-w-[700px] md:min-w-full w-full object-contain mx-auto">
+                                </div>
+                                
+                                <div class="bg-slate-50 p-3 text-xs text-slate-500 text-center border border-t-0 border-slate-200 rounded-b-2xl italic">
+                                    <span class="text-figc-blue font-bold">Figura 5.</span> Ricavi derivanti dal trasferimento di giocatori formati dal club negli ultimi dieci anni.
+                                </div>
+                                <span class="text-xs text-slate-400 block mt-1">(Fonte: Osservatorio Calcio CIES)</span>
+                            </div>
+
+                            <!-- Stile personalizzato scrollbar -->
+                            <style>
+                                .custom-scroll::-webkit-scrollbar {
+                                    width: 8px;
+                                    height: 8px;
+                                }
+                                .custom-scroll::-webkit-scrollbar-track {
+                                    background: #f1f5f9;
+                                    border-radius: 8px;
+                                }
+                                .custom-scroll::-webkit-scrollbar-thumb {
+                                    background: #cbd5e1;
+                                    border-radius: 8px;
+                                }
+                                .custom-scroll::-webkit-scrollbar-thumb:hover {
+                                    background: #94a3b8;
+                                }
+                            </style>
+                        </div>
+                    </div>
+
+                    <!-- Declino tecnico-atletico -->
+                    <div class="bg-white border border-slate-200 p-6 rounded-2xl shadow-sm">
+                        <h3 class="font-bold text-figc-dark text-lg mb-2">Declino tecnico-atletico e intensità di gioco</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                            Un dato che non lascia spazio a interpretazioni: la Serie A si posiziona al 49° posto su 50 campionati monitorati a livello mondiale per la percentuale di minuti giocati da giocatori Under 21 eleggibili per la nazionale, ovvero appena l'1,9%.
+                        </p>
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Il progressivo declino della qualità tecnica e la dispersione dei giovani talenti:</h4>
+                        <ul class="space-y-2 text-slate-700 text-sm">
+                            <li class="flex items-start"><svg class="w-4 h-4 text-figc-gold mr-2 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path></svg> La Serie A non figura tra i primi dieci campionati europei per metri percorsi in sprint;</li>
+                            <li class="flex items-start"><svg class="w-4 h-4 text-figc-gold mr-2 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path></svg> In Serie A, la velocità media del pallone nelle partite è significativamente inferiore (7,6 m/s) rispetto alla media della UEFA Champions League (10,4 m/s) e a quella degli altri principali campionati europei (9,2 m/s);</li>
+                            <li class="flex items-start"><svg class="w-4 h-4 text-figc-gold mr-2 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path></svg> La Serie A si posiziona ultima tra i primi cinque campionati europei per numero di dribbling a partita (26,69 contro 29,97);</li>
+                            <li class="flex items-start"><svg class="w-4 h-4 text-figc-gold mr-2 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path></svg> Dalla stagione 2019/20, il numero di dribbling riusciti in Serie A è in calo, passando da una media di 19,02 a partita a 12,36;</li>
+                            <li class="flex items-start"><svg class="w-4 h-4 text-figc-gold mr-2 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path></svg> La Serie A si posiziona ultima tra i cinque principali campionati europei per aggressività nelle fasi di pressing, concedendo un maggior numero di passaggi agli avversari quando sono in possesso palla.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Citazione finale con linea arancione -->
+            <div class="bg-blue-50/60 border-l-4 border-orange-500 p-6 rounded-r-2xl my-6">
+                <p class="text-figc-dark font-semibold text-sm sm:text-base leading-relaxed">
+                    "Invertire questa tendenza richiede l'adozione immediata di parametri industriali e standard rigorosi di minutaggio giovanile. È il passo decisivo per colmare le carenze strutturali che oggi relegano la competitività internazionale del nostro calcio a episodi sporadici."
+                </p>
+            </div>
+
+        </div>
+
+        <!-- Navigazione tra le pagine -->
+        <div class="mt-12 flex justify-between items-center">
+            <a href="analisi-contesto.html" class="text-sm font-semibold text-figc-blue hover:underline">
+                &larr; 1. Analisi del Contesto
+            </a>
+            <a href="riforma-modello-allenamento.html" class="bg-figc-blue hover:bg-blue-800 text-white px-6 py-3 rounded-xl text-sm font-semibold transition shadow-md border-b-2 border-figc-gold">
+                2. Riforma del Modello di Allenamento &rarr;
+            </a>
+        </div>
+
+    </main>
+
+    <!-- FOOTER DINAMICO -->
+    <div id="site-footer"></div>
+
+    <script>
+        const cacheBuster = '?v=' + new Date().getTime();
+        fetch('header.html' + cacheBuster)
+            .then(response => response.text())
+            .then(data => { document.getElementById('site-header').innerHTML = data; });
+
+        fetch('footer.html' + cacheBuster)
+            .then(response => response.text())
+            .then(data => { document.getElementById('site-footer').innerHTML = data; });
+    </script>
+
+</body>
+</html>

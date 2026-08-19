@@ -1,0 +1,632 @@
+﻿<!DOCTYPE html>
+<html lang="it" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rete dei Centri Federali Nazionali | Riforma FIGC 2026</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- File CSS esterno unificato -->
+    <link rel="stylesheet" href="style.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        figc: {
+                            blue: '#003399',
+                            dark: '#0B1D3A',
+                            light: '#F4F7FB',
+                            accent: '#0066CC',
+                            gold: '#C5A059',
+                            goldLight: '#E6D5B8'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- MathJax per LaTeX (Formule formali) - CONFIGURAZIONE NECESSARIA -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+
+    <!-- Script Lightbox Immagini -->
+    <script>
+    document.addEventListener("DOMContentLoaded", function() {
+        const modal = document.createElement('div');
+        modal.className = 'image-lightbox-modal';
+        const modalImg = document.createElement('img');
+        modal.appendChild(modalImg);
+        document.body.appendChild(modal);
+
+        const images = document.querySelectorAll('main img');
+
+        images.forEach(img => {
+            img.addEventListener('click', function() {
+                modal.style.display = 'flex';
+                modalImg.src = this.src;
+                document.body.style.overflow = 'hidden';
+            });
+        });
+
+        modal.addEventListener('click', function() {
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        });
+    });
+    </script>
+</head>
+<body class="bg-figc-light text-slate-800 font-sans antialiased">
+
+    <!-- HEADER DINAMICO -->
+    <div id="site-header"></div>
+
+    <!-- Hero della Pagina -->
+    <section class="bg-gradient-to-r from-figc-dark via-figc-blue to-blue-900 text-white py-16 border-b-4 border-figc-gold">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="text-xs font-bold uppercase tracking-widest text-figc-gold mb-3 block">Capitolo 6 &bull; L'Apice della Filiera Formativa</span>
+            <h1 class="text-3xl sm:text-5xl font-800 tracking-tight mb-4">Rete dei Centri Federali Nazionali</h1>
+            <p class="text-slate-200 text-base sm:text-lg font-light max-w-2xl mx-auto">
+                Centralizzare il perfezionamento dei profili ad alto potenziale, garantendo uniformità metodologica e superando la lotteria geografica.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contenuto Principale -->
+    <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-16">
+        
+        <!-- 6.1 & 6.2 Introduzione e Benchmarking -->
+        <section class="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-slate-200 space-y-8">
+            <div>
+                <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-2">Paragrafo 6.1 & 6.2</span>
+                <h2 class="text-2xl sm:text-3xl font-800 text-figc-dark mb-4">Visione Strategica e Modello "INF Clairefontaine"</h2>
+                <p class="text-slate-600 font-light mb-6">
+                    La Rete Nazionale dei Centri Federali (RNCF) rappresenta il vertice della piramide formativa. Ispirato all'eccellenza francese (<strong>INF Clairefontaine</strong>) ma adattato al contesto italiano, il sistema si fonda sulla <strong>Responsabilità Federale</strong>: lo sviluppo del talento d’élite non è delegato esclusivamente ai club, ma è protetto e incentivato da un’istituzione nazionale che agisce come garante della qualità.
+                </p>
+
+                <!-- Obiettivo dichiarato -->
+                <div class="bg-blue-50/60 border-l-4 border-orange-500 p-6 rounded-r-2xl my-6">
+                    <p class="text-figc-dark font-semibold text-sm sm:text-base leading-relaxed">
+                        Lo sviluppo del talento non deve dipendere esclusivamente dai club, ma essere garantito da un sistema nazionale strutturato.
+                    </p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-3">
+                    <span class="font-bold text-figc-blue text-sm block">Identificazione Precoce</span>
+                    <p class="text-xs text-slate-600 font-light leading-relaxed">Individuazione tempestiva dei migliori profili ad alto potenziale su tutto il territorio.</p>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-3">
+                    <span class="font-bold text-figc-blue text-sm block">Formazione d'Élite</span>
+                    <p class="text-xs text-slate-600 font-light leading-relaxed">Accesso a metodologie avanzate, infrastrutture top-level e staff di primissimo piano.</p>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-3">
+                    <span class="font-bold text-figc-blue text-sm block">Uniformità Metodologica</span>
+                    <p class="text-xs text-slate-600 font-light leading-relaxed">Garanzia di standard tecnici omogenei ai massimi livelli prestazionali nazionali.</p>
+                </div>
+            </div>
+        </section>
+
+       <!-- 6.3 & 6.3.1 Hub Polifunzionali e Sostenibilità Economica -->
+        <section class="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-slate-200 space-y-10">
+            <div>
+                <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-2">Paragrafo 6.3 & 6.3.1</span>
+                <h2 class="text-2xl sm:text-3xl font-800 text-figc-dark mb-4">I 15 Hub Federali di Eccellenza e Sostenibilità</h2>
+                <p class="text-slate-600 font-light leading-relaxed mb-6">
+                    Si prevede l'attivazione di 15 Hub Federali di Eccellenza, distribuiti strategicamente per abbattere le barriere geografiche evidenziate nell'analisi del Capitolo 2.
+                    Gli Hub devono essere concepiti non come cattedrali nel deserto ad uso esclusivo, ma come Centri di Alta Specializzazione Sportiva aperti 365 giorni l'anno, basati su tre direttrici strategiche:
+                </p>
+            </div>
+
+            <!-- Griglia delle 3 Direttrici Strategiche -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-3 hover:border-figc-gold transition shadow-sm">
+                    <div class="w-10 h-10 rounded-xl bg-figc-blue/10 flex items-center justify-center text-figc-blue font-bold text-sm">01</div>
+                    <h3 class="font-bold text-figc-dark text-sm sm:text-base">Ibridazione Multi-Sport</h3>
+                    <p class="text-xs text-slate-600 font-light leading-relaxed">
+                        Messi a disposizione di altre Federazioni (Atletica, Tennis, Basket, Volley, Rugby) per la preparazione d'élite. La condivisione degli spazi e delle foresterie ripartisce i costi operativi, aumentando l'efficienza sistemica.
+                    </p>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-3 hover:border-figc-gold transition shadow-sm">
+                    <div class="w-10 h-10 rounded-xl bg-figc-blue/10 flex items-center justify-center text-figc-blue font-bold text-sm">02</div>
+                    <h3 class="font-bold text-figc-dark text-sm sm:text-base">Servizi Medici a Disponibilità Locale</h3>
+                    <p class="text-xs text-slate-600 font-light leading-relaxed">
+                        Cliniche e laboratori aperti ad atleti locali, dilettanti e cittadini per screening, riabilitazione e test di soglia a tariffe agevolate o in convenzione con il SSR.
+                    </p>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-3 hover:border-figc-gold transition shadow-sm">
+                    <div class="w-10 h-10 rounded-xl bg-figc-blue/10 flex items-center justify-center text-figc-blue font-bold text-sm">03</div>
+                    <h3 class="font-bold text-figc-dark text-sm sm:text-base">Ottimizzazione dei Costi</h3>
+                    <p class="text-xs text-slate-600 font-light leading-relaxed">
+                        Proventi extra-calcio (strutture, consulenze, eventi) mirati a coprire integralmente i costi di manutenzione e gestione del personale specializzato.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Box Formula LaTeX Sostenibilità Hub -->
+            <div class="bg-gradient-to-br from-figc-dark to-blue-900 text-white p-6 sm:p-8 rounded-2xl shadow-md space-y-6">
+                <h3 class="text-lg font-bold text-figc-gold text-center">Modello di Sostenibilità Economica dell'Hub</h3>
+                <p class="text-xs text-slate-300 text-center">L'efficienza operativa dell'Hub ($E_{h}$) è espressa dalla capacità di diluire i costi fissi attraverso la diversificazione dei servizi:</p>
+                
+                <div class="bg-white/10 backdrop-blur p-6 rounded-xl border border-white/20 text-center">
+                    <div class="text-xl sm:text-2xl font-bold tracking-wider text-figc-gold">
+                        $$E_{h}=\frac{\sum R_{\mathrm{calcio}}+R_{\mathrm{med}}+R_{\mathrm{multi}}}{C_{f}+C_{v}}$$
+                    </div>
+                </div>
+
+                <div class="text-xs text-slate-300 font-light space-y-1">
+                    <p><strong>Dove:</strong></p>
+                    <p>&bull; $R_{\mathrm{calcio}}$: Ricavi/Valore generato dall'attività federale.</p>
+                    <p>&bull; $R_{\mathrm{med}}$: Ricavi da servizi di Medicina dello Sport e laboratori locali.</p>
+                    <p>&bull; $R_{\mathrm{multi}}$: Ricavi da locazione e utilizzo da parte di altre discipline.</p>
+                    <p>&bull; $C_{f}+C_{v}$: Costi fissi e variabili di gestione.</p>
+                </div>
+            </div>
+
+            <!-- Criteri di Implementazione Logistica -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-2">
+                <div class="bg-slate-50 border border-slate-200 p-5 rounded-2xl space-y-2">
+                    <span class="font-bold text-figc-blue text-sm block">Copertura Omogenea</span>
+                    <p class="text-xs text-slate-600 font-light">Localizzazione basata sulla densità di tesserati per bilanciare il gap storico tra Nord e Sud.</p>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 p-5 rounded-2xl space-y-2">
+                    <span class="font-bold text-figc-blue text-sm block">Accessibilità Logistica</span>
+                    <p class="text-xs text-slate-600 font-light">Centri situati in nodi di trasporto primari per facilitare la mobilità di atleti e cittadini.</p>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 p-5 rounded-2xl space-y-2">
+                    <span class="font-bold text-figc-blue text-sm block">Infrastrutture di Top-Level</span>
+                    <p class="text-xs text-slate-600 font-light">Ogni centro deve disporre di laboratori di analisi dati, cliniche di medicina dello sport e campi con standard internazionali.</p>
+                </div>
+            </div>
+
+            <!-- Obiettivo dichiarato (Ridisegnato con enfasi visiva pulita) -->
+            <div class="bg-gradient-to-r from-blue-50 to-indigo-50/40 border-l-4 border-figc-gold p-6 rounded-r-2xl shadow-sm">
+                <p class="text-xs font-bold text-figc-gold uppercase tracking-wider mb-1">Principio Fondamentale</p>
+                <p class="text-figc-dark font-semibold text-sm sm:text-base leading-relaxed">
+                    Lo sviluppo del talento non deve dipendere esclusivamente dai club, ma essere garantito da un sistema nazionale strutturato.
+                </p>
+            </div>
+        </section>
+
+        <!-- 6.3.2 Strategia Brownfield e Flessibilità -->
+        <section class="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-slate-200 space-y-6">
+            <div>
+                <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-2">Paragrafo 6.3.2</span>
+                <h2 class="text-2xl sm:text-3xl font-800 text-figc-dark mb-4">Flessibilità Infrastrutturale e Strategia "Brownfield"</h2>
+                <p class="text-slate-600 font-light mb-6">
+                    Per ottimizzare le risorse ed evitare cattedrali nel deserto, la FIGC adotta un approccio ibrido basato sulla realtà infrastrutturale regionale:
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-3">
+                    <h3 class="font-bold text-base text-figc-dark">Modello di Locazione Operativa (Hub Convenzionati)</h3>
+                    <p class="text-xs text-slate-600 font-light leading-relaxed">
+                        Nelle regioni con strutture già idonee (es. centri di club professionistici), si stipulano accordi di partenariato. <br><strong>Vantaggio:</strong> Abbattimento dei costi e attivazione immediata, garantendo priorità federale e polifunzionalità.
+                    </p>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-3">
+                    <h3 class="font-bold text-base text-figc-dark">Modello di Implementazione Diretta (Hub Federali)</h3>
+                    <p class="text-xs text-slate-600 font-light leading-relaxed">
+                        Nelle aree sprovviste (es. diverse zone del Sud e delle Isole), la FIGC procede con investimenti diretti ex-novo. <br><strong>Obiettivo:</strong> Colmare il gap infrastrutturale storico e azzerare la penalizzazione geografica.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-slate-50 border border-slate-200 p-5 rounded-2xl text-xs text-slate-600 italic">
+                "Non stiamo costruendo una 'Ferrari' che resta in garage dal lunedì al venerdì, ma un 'motore di Formula 1' montato su un telaio che serve a tutta la città e regione."
+            </div>
+        </section>
+
+                        <!-- Figura 1 -->
+                <div class="my-6 overflow-hidden rounded-2xl border border-slate-200 shadow-sm bg-slate-100 flex flex-col items-center">
+                    <img src="img/ArchitetturaPolifunzionale.png" alt="L'Architettura Polifunzionali (Hub come Community Asset). (Immagine generata con AI.)" class="w-full max-h-[500px] object-contain hover:scale-105 transition duration-500">
+                    <div class="w-full bg-slate-50 p-3 text-xs text-slate-500 text-center border-t border-slate-100 italic">
+                        <span class="text-figc-blue font-bold">Figura 1.</span> L'Architettura Polifunzionali (Hub come "Community Asset"). (Immagine generata con AI.)
+                    </div>
+                </div>
+
+        <!-- 6.4 & 6.5 Dual Pathway e Indice di Copertura del Talento (ICT) -->
+<section class="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-slate-200 space-y-8">
+    <div>
+        <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-2">Paragrafo 6.4</span>
+        <h2 class="text-2xl sm:text-3xl font-800 text-figc-dark mb-4">Dual Pathway e Scouting Attivo (ICT)</h2>
+        <p class="text-slate-600 font-light mb-6 leading-relaxed">
+            I centri federali non sostituiscono i club, ma intervengono con sessioni supplementari ad alta intensità (Dual Pathway) preservando la stabilità socio-educativa. Lo scouting attivo garantisce che il talento venga ricercato ovunque, non atteso.
+        </p>
+    </div>
+
+    <!-- Approccio di integrazione non esclusiva (Elenco Strutturato a Griglia/Card) -->
+    <div class="space-y-4">
+        <p class="text-xs font-bold text-slate-500 uppercase tracking-wider">A differenza di altri modelli europei, il sistema italiano adotta un approccio di integrazione non esclusiva:</p>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <!-- Card 1 -->
+            <div class="bg-slate-50 border border-slate-200 p-5 rounded-2xl space-y-2">
+                <div class="w-8 h-8 rounded-lg bg-figc-blue/10 text-figc-blue flex items-center justify-center font-bold text-sm">01</div>
+                <h4 class="font-bold text-figc-dark text-sm">Sinergia Club-Federazione</h4>
+                <p class="text-xs text-slate-600 font-light leading-relaxed">L’atleta mantiene il tesseramento e il percorso ordinario presso il proprio club.</p>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="bg-slate-50 border border-slate-200 p-5 rounded-2xl space-y-2">
+                <div class="w-8 h-8 rounded-lg bg-figc-blue/10 text-figc-blue flex items-center justify-center font-bold text-sm">02</div>
+                <h4 class="font-bold text-figc-dark text-sm">Arricchimento Formativo</h4>
+                <p class="text-xs text-slate-600 font-light leading-relaxed">Il Centro Federale interviene con sessioni supplementari ad alta intensità, focalizzate su lacune specifiche e sviluppo cognitivo avanzato.</p>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="bg-slate-50 border border-slate-200 p-5 rounded-2xl space-y-2">
+                <div class="w-8 h-8 rounded-lg bg-figc-blue/10 text-figc-blue flex items-center justify-center font-bold text-sm">03</div>
+                <h4 class="font-bold text-figc-dark text-sm">Stabilità Socio-Educativa</h4>
+                <p class="text-xs text-slate-600 font-light leading-relaxed">Si evita lo sradicamento precoce del giovane dal contesto familiare e sociale, riducendo il rischio di burnout.</p>
+            </div>
+        </div>
+    </div>
+</section>
+    <!-- 6.5 Il Processo di Selezione e Scouting Attivo -->
+<section class="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-slate-200 space-y-8">
+    
+    <!-- Intestazione Paragrafo -->
+    <div>
+        <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-2">Paragrafo 6.5</span>
+        <h2 class="text-2xl sm:text-3xl font-800 text-figc-dark mb-4">Il Processo di Selezione e Scouting Attivo</h2>
+
+
+                    <!-- Obiettivo dichiarato (Ridisegnato con enfasi visiva pulita) -->
+            <div class="bg-gradient-to-r from-blue-50 to-indigo-50/40 border-l-4 border-figc-gold p-6 rounded-r-2xl shadow-sm">
+                <p class="text-xs font-bold text-figc-gold uppercase tracking-wider mb-1">Principio operativo</p>
+                <p class="text-figc-dark font-semibold text-sm sm:text-base leading-relaxed">
+                    Il talento deve essere ricercato attivamente, non atteso.
+                </p>
+            </div>
+
+        <!-- Principi di Osservazione (Griglia) -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+            <div class="bg-slate-50 border border-slate-200 p-4 rounded-2xl space-y-2">
+                <div class="w-8 h-8 rounded-lg bg-figc-blue/10 text-figc-blue flex items-center justify-center font-bold text-sm">01</div>
+                <h4 class="font-bold text-figc-dark text-sm">Osservazione Sistematica</h4>
+                <p class="text-xs text-slate-600 font-light">Monitoraggio costante delle competizioni giovanili su tutto il territorio.</p>
+            </div>
+            <div class="bg-slate-50 border border-slate-200 p-4 rounded-2xl space-y-2">
+                <div class="w-8 h-8 rounded-lg bg-figc-blue/10 text-figc-blue flex items-center justify-center font-bold text-sm">02</div>
+                <h4 class="font-bold text-figc-dark text-sm">Collaborazione Diffusa</h4>
+                <p class="text-xs text-slate-600 font-light">Sineregia attiva con i club professionistici e le scuole calcio di base.</p>
+            </div>
+            <div class="bg-slate-50 border border-slate-200 p-4 rounded-2xl space-y-2">
+                <div class="w-8 h-8 rounded-lg bg-figc-blue/10 text-figc-blue flex items-center justify-center font-bold text-sm">03</div>
+                <h4 class="font-bold text-figc-dark text-sm">Approccio Data-Driven</h4>
+                <p class="text-xs text-slate-600 font-light">Utilizzo di indicatori di performance oggettivi e algoritmi di proiezione.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Meccanismi Operativi -->
+    <div class="bg-slate-50 border border-slate-200 p-6 sm:p-8 rounded-2xl space-y-4">
+        <h3 class="font-bold text-base text-figc-dark">Meccanismi Operativi</h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs text-slate-600 font-light">
+            <div class="bg-white p-4 rounded-xl border border-slate-200 space-y-1">
+                <strong class="text-figc-blue block mb-1">Target Selettivo</strong>
+                Individuazione dei migliori 30–40 atleti per fascia d'età in ogni area geografica di riferimento coperta dall'Hub.
+            </div>
+            <div class="bg-white p-4 rounded-xl border border-slate-200 space-y-1">
+                <strong class="text-figc-blue block mb-1">Scouting Predittivo</strong>
+                Integrazione tra metriche di performance basate sui dati e osservazione qualitativa sul campo.
+            </div>
+            <div class="bg-white p-4 rounded-xl border border-slate-200 space-y-1">
+                <strong class="text-figc-blue block mb-1">Inclusività Periferica</strong>
+                Monitoraggio capillare anche dei contesti non professionistici e delle aree geografiche remote.
+            </div>
+        </div>
+    </div>
+
+    <!-- Box Formula LaTeX ICT -->
+    <div class="bg-gradient-to-br from-figc-dark to-blue-900 text-white p-6 sm:p-8 rounded-2xl shadow-md space-y-6">
+        <h3 class="text-lg font-bold text-figc-gold text-center">Indice di Copertura del Talento (ICT)</h3>
+        <p class="text-xs text-slate-300 text-center">L'efficienza della rete di scouting federale è misurata dall'indice di copertura:</p>
+        
+        <div class="bg-white/10 backdrop-blur p-6 rounded-xl border border-white/20 text-center overflow-x-auto">
+            <div class="text-xl sm:text-2xl font-bold tracking-wider text-figc-gold">
+                $$I_{ct} = \frac{T_{i}}{T_{i} + T_{l} + T_{p}} \cdot 100$$
+            </div>
+        </div>
+
+        <div class="text-xs text-slate-300 font-light space-y-2 bg-black/20 p-4 rounded-xl border border-white/10">
+            <p class="font-bold text-white mb-1">Dove:</p>
+            <p class="flex items-start gap-2"><span class="text-figc-gold font-bold">&bull;</span> <span>$T_{i}$: Talenti identificati e inseriti nei Centri Federali.</span></p>
+            <p class="flex items-start gap-2"><span class="text-figc-gold font-bold">&bull;</span> <span>$T_{l}$: Talenti presenti nei club di alto livello.</span></p>
+            <p class="flex items-start gap-2"><span class="text-figc-gold font-bold">&bull;</span> <span>$T_{p}$: Talenti presenti in contesti periferici/minori.</span></p>
+        </div>
+    </div>
+
+    <!-- Analisi dei Valori e degli Obiettivi (Bassi vs Alti) -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-red-50/50 border border-red-200/60 p-6 rounded-2xl space-y-2">
+            <h4 class="font-bold text-red-900 text-sm flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-red-500"></span> Indice Basso (es. 40%)
+            </h4>
+            <p class="text-xs text-slate-600 font-light leading-relaxed">
+                Più della metà dei potenziali campioni gioca in contesti non monitorati, privi di allenamento standardizzato, con un alto rischio di abbandono precoce prima del professionismo.
+            </p>
+        </div>
+        <div class="bg-emerald-50/50 border border-emerald-200/60 p-6 rounded-2xl space-y-2">
+            <h4 class="font-bold text-emerald-900 text-sm flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-emerald-500"></span> Indice Superiore al 95%
+            </h4>
+            <p class="text-xs text-slate-600 font-light leading-relaxed">
+                Rete capillare: quasi ogni singolo talento ad alto potenziale è censito nel database federale e riceve formazione d'élite, azzerando le dispersioni.
+            </p>
+        </div>
+    </div>
+
+    <!-- Pilastri della Riforma del Talento -->
+    <div class="space-y-4">
+        <h3 class="text-xl font-bold text-figc-dark">Perché puntare a una copertura del 95%?</h3>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div class="bg-slate-50 border border-slate-200 p-5 rounded-2xl space-y-2">
+                <strong class="text-figc-blue block text-sm">Fine della "Lotteria Geografica"</strong>
+                <p class="text-xs text-slate-600 font-light leading-relaxed">La regione di nascita non determina più il futuro: la rete federale intercetta il talento ovunque (es. superamento del gap tra Nord e Sud/Isole).</p>
+            </div>
+            <div class="bg-slate-50 border border-slate-200 p-5 rounded-2xl space-y-2">
+                <strong class="text-figc-blue block text-sm">Efficienza Industriale</strong>
+                <p class="text-xs text-slate-600 font-light leading-relaxed">Nel calcio come nell'industria, perdere materia prima di qualità nei dilettanti è uno spreco economico e di asset nazionale.</p>
+            </div>
+            <div class="bg-slate-50 border border-slate-200 p-5 rounded-2xl space-y-2">
+                <strong class="text-figc-blue block text-sm">Standardizzazione Tattica</strong>
+                <p class="text-xs text-slate-600 font-light leading-relaxed">Il 95% dei futuri professionisti cresce con la stessa filosofia proattiva e intensità atletica, rendendo la Nazionale una macchina rodata.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Chiusura concettuale -->
+    <div class="bg-gradient-to-r from-blue-50 to-indigo-50/40 border-l-4 border-figc-gold p-6 rounded-r-2xl shadow-sm space-y-2">
+        <p class="text-xs font-bold text-figc-gold uppercase tracking-wider">Cambio di Paradigma</p>
+        <p class="text-figc-dark font-semibold text-sm sm:text-base leading-relaxed">
+            È la differenza tra pescare con la canna da pesca (modello attuale) e una rete a maglie strettissime che copre tutto il Paese. Tendere al 95% significa passare dalla speranza alla certezza matematica: ovunque nasca il prossimo campione, la FIGC lo troverà e lo valorizzerà.
+        </p>
+    </div>
+
+    <p class="text-slate-600 text-xs sm:text-sm font-light leading-relaxed bg-slate-50 border border-slate-200 p-4 rounded-2xl text-center">
+        L'obiettivo della riforma è tendere a un ICT superiore al <strong class="text-figc-dark font-semibold">95%</strong> attraverso milestone progressive (60% &rarr; 75% &rarr; 90%), ponendo fine alla "Lotteria Geografica" e trasformando lo scouting in un processo industriale efficiente.
+    </p>
+</section>
+
+<!-- 6.6, 6.7 Summit, Gerarchia e Phased Scalability -->
+    <section class="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-slate-200 space-y-8">
+        <div>
+            <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-2">Paragrafo 6.6 & 6.7</span>
+            <h2 class="text-2xl sm:text-3xl font-800 text-figc-dark mb-4">Gerarchia Formativa, Summit ed Esecuzione</h2>
+            <p class="text-slate-600 font-light mb-6 leading-relaxed">
+                Il momento apicale dell'attività federale è rappresentato dai <strong class="text-figc-dark font-semibold">Ritiri Intensivi Annuali</strong> (giugno/luglio/agosto), al termine dell’anno scolastico, pensati per consolidare i pilastri tecnici nazionali e creare un’identità di gioco comune.
+            </p>
+        </div>
+
+        <!-- Dettagli Ritiri Intensivi (Summit) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 bg-slate-50 border border-slate-200 p-6 sm:p-8 rounded-2xl">
+            <!-- Caratteristiche -->
+            <div class="space-y-3">
+                <h4 class="font-bold text-figc-dark text-sm flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-figc-blue"></span> Caratteristiche Principali
+                </h4>
+                <ul class="text-xs text-slate-600 font-light space-y-2">
+                    <li class="flex items-start gap-2"><span class="text-figc-gold font-bold">&bull;</span> <span><strong>Durata estesa:</strong> full-immersion mirata alla crescita intensiva.</span></li>
+                    <li class="flex items-start gap-2"><span class="text-figc-gold font-bold">&bull;</span> <span><strong>Allenamento quotidiano:</strong> ritmi di lavoro di stampo professionistico.</span></li>
+                    <li class="flex items-start gap-2"><span class="text-figc-gold font-bold">&bull;</span> <span><strong>Integrazione:</strong> sinergia totale tra tecnica, tattica e preparazione atletica.</span></li>
+                </ul>
+            </div>
+
+            <!-- Obiettivi e Valutazione -->
+            <div class="space-y-3">
+                <h4 class="font-bold text-figc-dark text-sm flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-figc-gold"></span> Obiettivi & Valutazione
+                </h4>
+                <p class="text-xs text-slate-600 font-light leading-relaxed">
+                    <strong>Obiettivo:</strong> Consolidamento dei pilastri tecnici nazionali e creazione di un’identità di gioco comune.
+                </p>
+                <p class="text-xs text-slate-600 font-light leading-relaxed">
+                    <strong>Valutazione Multidisciplinare:</strong> Test fisici, tecnici e psicologici approfonditi per definire il Piano Individuale di Sviluppo di ogni atleta per la stagione successiva.
+                </p>
+            </div>
+        </div>
+
+        <!-- Gerarchia Formativa (3 Livelli) -->
+        <div class="space-y-4">
+            <h3 class="text-xl font-bold text-figc-dark">La Gerarchia Formativa del Sistema</h3>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- 1. Scuole Calcio -->
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-3">
+                    <div class="w-8 h-8 rounded-lg bg-figc-blue/10 text-figc-blue flex items-center justify-center font-bold text-sm">01</div>
+                    <span class="font-bold text-figc-dark text-base block">Scuole Calcio (Base)</span>
+                    <ul class="text-xs text-slate-600 font-light space-y-2">
+                        <li class="flex items-start gap-2"><span class="text-figc-blue font-bold">&bull;</span> Primo accesso al calcio</li>
+                        <li class="flex items-start gap-2"><span class="text-figc-blue font-bold">&bull;</span> Focus su socialità e psicomotricità</li>
+                        <li class="flex items-start gap-2"><span class="text-figc-blue font-bold">&bull;</span> Applicazione programmi standard</li>
+                    </ul>
+                </div>
+
+                <!-- 2. Vivai -->
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-3">
+                    <div class="w-8 h-8 rounded-lg bg-figc-blue/10 text-figc-blue flex items-center justify-center font-bold text-sm">02</div>
+                    <span class="font-bold text-figc-dark text-base block">Vivai (Intermedio)</span>
+                    <ul class="text-xs text-slate-600 font-light space-y-2">
+                        <li class="flex items-start gap-2"><span class="text-figc-blue font-bold">&bull;</span> Sviluppo tecnico-tattico avanzato</li>
+                        <li class="flex items-start gap-2"><span class="text-figc-blue font-bold">&bull;</span> Selezione progressiva talenti</li>
+                        <li class="flex items-start gap-2"><span class="text-figc-blue font-bold">&bull;</span> Monitoraggio e personalizzazione</li>
+                    </ul>
+                </div>
+
+                <!-- 3. Centri Federali -->
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-3">
+                    <div class="w-8 h-8 rounded-lg bg-figc-gold/20 text-figc-gold flex items-center justify-center font-bold text-sm">03</div>
+                    <span class="font-bold text-figc-dark text-base block">Centri Federali (Élite)</span>
+                    <ul class="text-xs text-slate-600 font-light space-y-2">
+                        <li class="flex items-start gap-2"><span class="text-figc-gold font-bold">&bull;</span> Perfezionamento profili top</li>
+                        <li class="flex items-start gap-2"><span class="text-figc-gold font-bold">&bull;</span> Formazione di altissimo livello</li>
+                        <li class="flex items-start gap-2"><span class="text-figc-gold font-bold">&bull;</span> Selezionare, sviluppare, perfezionare</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Figura 2 -->
+        <div class="pt-2">
+            <div class="overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 flex flex-col items-center shadow-sm">
+                <img src="img/IntegrazioneCompetenze.jpg" alt="Integrazione delle Compentenze: DUAL PATHWAY E GERARCHIA" class="w-full max-h-[500px] object-contain hover:scale-[1.02] transition duration-500 p-2">
+                <div class="w-full bg-white p-4 text-xs text-slate-500 text-center border-t border-slate-100 font-medium">
+                    <span class="text-figc-blue font-bold">Figura 2.</span> Integrazione delle Compentenze: DUAL PATHWAY e GERARCHIA. <span class="italic text-slate-400">(Immagine generata con AI)</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+            <!-- 6.8 & 12.2 Phased Scalability e Criticità Operative -->
+<section class="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-slate-200 space-y-8">
+    
+    <!-- Sezione 6.8: Criticità Operative -->
+    <div class="space-y-4">
+        <div>
+            <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-2">Paragrafo 6.8</span>
+            <h2 class="text-2xl sm:text-3xl font-800 text-figc-dark mb-3">Analisi delle Criticità Operative</h2>
+            <p class="text-slate-600 font-light leading-relaxed">
+                La creazione simultanea di 15 Hub Federali presenta variabili critiche che potrebbero rallentare l'efficacia della riforma:
+            </p>
+        </div>
+
+        <!-- Griglia Criticità -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="bg-slate-50 border border-slate-200 p-5 rounded-2xl space-y-1">
+                <h4 class="font-bold text-figc-dark text-sm flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-red-500"></span> Tempi di Realizzazione
+                </h4>
+                <p class="text-xs text-slate-600 font-light">Lungaggini burocratiche e cantieristiche.</p>
+            </div>
+            <div class="bg-slate-50 border border-slate-200 p-5 rounded-2xl space-y-1">
+                <h4 class="font-bold text-figc-dark text-sm flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-red-500"></span> Costi Politici
+                </h4>
+                <p class="text-xs text-slate-600 font-light">Necessità di negoziazioni complesse con le amministrazioni regionali.</p>
+            </div>
+            <div class="bg-slate-50 border border-slate-200 p-5 rounded-2xl space-y-1 sm:col-span-2">
+                <h4 class="font-bold text-figc-dark text-sm flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-red-500"></span> Inerzia Sistemica
+                </h4>
+                <p class="text-xs text-slate-600 font-light">Resistenze al cambiamento metodologico da parte delle realtà locali consolidate.</p>
+            </div>
+        </div>
+    </div>
+
+    <hr class="border-slate-100">
+
+    <!-- Sezione 12.2: La Soluzione (Phased Scalability) -->
+    <div class="space-y-6">
+        <div>
+            <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-2">Paragrafo 12.2</span>
+            <h3 class="text-xl sm:text-2xl font-bold text-figc-dark mb-2">La Soluzione: Il Modello "Phased Scalability"</h3>
+            <p class="text-slate-600 font-light leading-relaxed">
+                Al fine di mitigare tali rischi, si propone una strategia di implementazione modulare suddivisa in tre fasi, partendo da un Nucleo Pilota.
+            </p>
+        </div>
+
+        <!-- Fasi in stile timeline / card verticali -->
+        <div class="space-y-4">
+            <!-- Fase 1 -->
+            <div class="bg-gradient-to-r from-slate-50 to-blue-50/30 border border-slate-200 p-6 rounded-2xl space-y-3">
+                <div class="flex items-center justify-between flex-wrap gap-2">
+                    <h4 class="font-bold text-figc-blue text-base">Fase 1: I "Pionieri" (da 3 a 6 Hub Pilota)</h4>
+                    <span class="text-[10px] font-bold bg-figc-blue/10 text-figc-blue px-2.5 py-1 rounded-full uppercase tracking-wider">Avvio</span>
+                </div>
+                <p class="text-xs text-slate-600 font-light">
+                    Si prevede l'attivazione iniziale di 3 o 6 Hub strategici, selezionati per rappresentare diverse realtà socio-economiche (es. 2 al Nord, 2 al Centro, 2 al Sud).
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+                    <div class="bg-white p-3 rounded-xl border border-slate-200/60 text-xs">
+                        <strong class="text-figc-dark block mb-1">Obiettivo:</strong> Testare il protocollo metodologico e il modello di business polifunzionale.
+                    </div>
+                    <div class="bg-white p-3 rounded-xl border border-slate-200/60 text-xs">
+                        <strong class="text-figc-dark block mb-1">Vantaggio & Case History:</strong> Costi di avvio contenuti, "fine-tuning" della formula e dimostrazione empirica del successo per abbattere le resistenze politiche.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fase 2 -->
+            <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-3">
+                <div class="flex items-center justify-between flex-wrap gap-2">
+                    <h4 class="font-bold text-figc-dark text-base">Fase 2: Consolidamento e Validazione dei Dati</h4>
+                    <span class="text-[10px] font-bold bg-slate-200 text-slate-700 px-2.5 py-1 rounded-full uppercase tracking-wider">Analisi</span>
+                </div>
+                <p class="text-xs text-slate-600 font-light">
+                    In questa fase, i dati raccolti negli Hub pilota (miglioramento delle performance, indici di utilizzo, ricavi extra-calcistici) vengono analizzati per ottimizzare il piano nazionale. <strong>Scalabilità:</strong> Si passa dai centri pilota alla rete estesa solo dopo aver validato il modello di efficienza.
+                </p>
+            </div>
+
+            <!-- Fase 3 -->
+            <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-3">
+                <div class="flex items-center justify-between flex-wrap gap-2">
+                    <h4 class="font-bold text-figc-dark text-base">Fase 3: Espansione Sistemica (Target 15 Hub)</h4>
+                    <span class="text-[10px] font-bold bg-figc-gold/20 text-figc-gold px-2.5 py-1 rounded-full uppercase tracking-wider">Completamento</span>
+                </div>
+                <p class="text-xs text-slate-600 font-light">
+                    Una volta standardizzato il processo, la rete viene completata su scala nazionale. Gli Hub pilota fungeranno da "mentori" per i nuovi centri regionali.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Figura 3 integrata nella sezione -->
+    <div class="pt-4">
+        <div class="overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 flex flex-col items-center shadow-sm">
+            <img src="img/PianoScalabilita.jpg" alt="Piano di Scalabilità (PHASED SCALABILITY)" class="w-full max-h-[500px] object-contain hover:scale-[1.02] transition duration-500 p-2">
+            <div class="w-full bg-white p-4 text-xs text-slate-500 text-center border-t border-slate-100 font-medium">
+                <span class="text-figc-blue font-bold">Figura 3.</span> Piano di Scalabilità (PHASED SCALABILITY). <span class="italic text-slate-400">(Immagine generata con AI)</span>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+        <!-- Navigazione tra le pagine -->
+        <div class="mt-12 flex justify-between items-center">
+            <a href="evoluzione-culturale.html" class="text-sm font-semibold text-figc-blue hover:underline">
+                &larr; 5. Evoluzione Culturale
+            </a>
+            <a href="sostenibilità-economica.html" class="bg-figc-blue hover:bg-blue-800 text-white px-6 py-3 rounded-xl text-sm font-semibold transition shadow-md border-b-2 border-figc-gold">
+                7. Sostenibilità Economica e Regolazione Finanziaria &rarr;
+            </a>
+        </div>
+
+    </main>
+
+    <!-- FOOTER DINAMICO -->
+    <div id="site-footer"></div>
+
+    <!-- Script di caricamento componenti -->
+    <script>
+        const cacheBuster = '?v=' + new Date().getTime();
+        fetch('header.html' + cacheBuster)
+            .then(response => response.text())
+            .then(data => { document.getElementById('site-header').innerHTML = data; });
+
+        fetch('footer.html' + cacheBuster)
+            .then(response => response.text())
+            .then(data => { document.getElementById('site-footer').innerHTML = data; });
+    </script>
+
+</body>
+</html>

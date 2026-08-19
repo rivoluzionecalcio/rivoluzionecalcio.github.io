@@ -1,0 +1,445 @@
+﻿<!DOCTYPE html>
+<html lang="it" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riforma del Modello di Allenamento | Riforma FIGC 2026</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- File CSS esterno unificato -->
+    <link rel="stylesheet" href="style.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        figc: {
+                            blue: '#003399',
+                            dark: '#0B1D3A',
+                            light: '#F4F7FB',
+                            accent: '#0066CC',
+                            gold: '#C5A059',
+                            goldLight: '#E6D5B8'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <script>
+    document.addEventListener("DOMContentLoaded", function() {
+        // Crea il modale HTML per il lightbox se non esiste già
+        const modal = document.createElement('div');
+        modal.className = 'image-lightbox-modal';
+        const modalImg = document.createElement('img');
+        modal.appendChild(modalImg);
+        document.body.appendChild(modal);
+
+        // Seleziona tutte le immagini dentro il tag <main>
+        const images = document.querySelectorAll('main img');
+
+        images.forEach(img => {
+            img.addEventListener('click', function() {
+                modal.style.display = 'flex';
+                modalImg.src = this.src;
+                document.body.style.overflow = 'hidden'; // Blocca lo scroll della pagina sotto
+            });
+        });
+
+        // Chiude il modale al click ovunque sullo sfondo scuro o sull'immagine
+        modal.addEventListener('click', function() {
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto'; // Ripristina lo scroll
+        });
+    });
+    </script>
+</head>
+<body class="bg-figc-light text-slate-800 font-sans antialiased">
+
+    <!-- HEADER DINAMICO -->
+    <div id="site-header"></div>
+
+    <!-- Hero della Pagina -->
+    <section class="bg-gradient-to-r from-figc-dark via-figc-blue to-blue-900 text-white py-16 border-b-4 border-figc-gold">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="text-xs font-bold uppercase tracking-widest text-figc-gold mb-3 block">Capitolo 3 &bull; Core del Sistema</span>
+            <h1 class="text-3xl sm:text-5xl font-800 tracking-tight mb-4">Riforma del Modello di Allenamento</h1>
+            <p class="text-slate-200 text-base sm:text-lg font-light max-w-2xl mx-auto">
+                Standardizzazione nazionale dei protocolli, contenuti tecnici obbligatori, sviluppo cognitivo e modello atletico integrato.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contenuto Principale -->
+    <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-16">
+        
+        <!-- 3.1 Standardizzazione Nazionale dei Protocolli -->
+        <section class="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-slate-200 space-y-8">
+            <div>
+                <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-2">Paragrafo 3.1</span>
+                <h2 class="text-2xl sm:text-3xl font-800 text-figc-dark mb-4">Standardizzazione Nazionale dei Protocolli</h2>
+                
+                <!-- Box Problema / Gap -->
+                <div class="bg-rose-50/60 border-l-4 border-rose-500 p-6 rounded-r-2xl my-6">
+                    <h3 class="text-rose-900 font-bold text-sm uppercase tracking-wider mb-2">Problema Attuale & Il Gap</h3>
+                    <ul class="space-y-2 text-slate-700 text-sm sm:text-base">
+                        <li>&bull; I bambini iniziano nelle scuole calcio locali con una qualità degli allenatori altamente variabile.</li>
+                        <li>&bull; Assenza totale di una metodologia uniforme sul territorio.</li>
+                    </ul>
+                    <p class="text-rose-900 font-semibold text-sm sm:text-base mt-4 pt-3 border-t border-rose-200">
+                        La qualità formativa subisce una fluttuazione eccessiva tra le diverse realtà locali, generando una vera e propria <strong>"lotteria del talento"</strong>.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Proposta -->
+            <div class="space-y-4">
+                <h3 class="text-xl font-bold text-figc-dark border-l-4 border-figc-gold pl-4">La Proposta: Introduzione di un Sistema Nazionale Standardizzato</h3>
+                <p class="text-slate-600 leading-relaxed font-light">
+                    Tutti gli allenamenti di tutte le scuole calcio sul territorio italiano, suddivisi per fascia di età, saranno definiti centralmente. Un numeroso <strong>Comitato di Esperti Multidisciplinare</strong> (composto da 50 a 100 esperti tra Allenatori UEFA Pro, preparatori atletici, pedagogisti sportivi e analisti tecnici) concorderà e stipulerà il calendario degli allenamenti, aggiornato e migliorato annualmente secondo le metodologie più innovative.
+                </p>
+            </div>
+
+            <!-- Struttura e Meccanismo Operativo -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-4">
+                <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200">
+                    <h4 class="font-bold text-figc-dark mb-3 flex items-center">
+                        <span class="w-2 h-2 rounded-full bg-figc-blue mr-2"></span> Struttura del Modello
+                    </h4>
+                    <p class="text-xs text-slate-500 mb-3">Ogni allenamento sarà composto da:</p>
+                    <ul class="space-y-2 text-sm text-slate-700">
+                        <li class="flex items-center"><svg class="w-4 h-4 text-figc-gold mr-2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>Moduli obbligatori</li>
+                        <li class="flex items-center"><svg class="w-4 h-4 text-figc-gold mr-2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>Esercizi standardizzati</li>
+                        <li class="flex items-center"><svg class="w-4 h-4 text-figc-gold mr-2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>Varianti personalizzabili</li>
+                    </ul>
+                </div>
+
+                <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200">
+                    <h4 class="font-bold text-figc-dark mb-3 flex items-center">
+                        <span class="w-2 h-2 rounded-full bg-figc-blue mr-2"></span> Obiettivi del Sistema
+                    </h4>
+                    <ul class="space-y-2 text-sm text-slate-700 pt-1">
+                        <li class="flex items-center"><svg class="w-4 h-4 text-emerald-600 mr-2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>Garantire qualità minima ovunque</li>
+                        <li class="flex items-center"><svg class="w-4 h-4 text-emerald-600 mr-2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>Mantenere flessibilità operativa</li>
+                        <li class="flex items-center"><svg class="w-4 h-4 text-emerald-600 mr-2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>Eliminare l'improvvisazione</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Tabella Confronto: Sistema Attuale vs Riformato -->
+            <div class="pt-6">
+                <h3 class="text-lg font-bold text-figc-dark mb-4">Il Gap vs La Soluzione</h3>
+                <div class="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">
+                    <table class="w-full text-left border-collapse text-sm">
+                        <thead>
+                            <tr class="bg-figc-dark text-white">
+                                <th class="p-4 font-semibold w-1/2">Sistema Attuale (La "Lotteria del Talento")</th>
+                                <th class="p-4 font-semibold w-1/2">Sistema Riformato (L'Industria del Metodo)</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-200 bg-white">
+                            <tr>
+                                <td class="p-4 text-rose-700 bg-rose-50/30">❌ Qualità degli allenatori altamente variabile</td>
+                                <td class="p-4 text-emerald-700 bg-emerald-50/30">🟢 Qualità minima garantita su tutto il territorio</td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 text-rose-700 bg-rose-50/30">❌ Assenza di una metodologia uniforme</td>
+                                <td class="p-4 text-emerald-700 bg-emerald-50/30">🟢 Protocolli standardizzati definiti da un pool di 50-100 esperti</td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 text-rose-700 bg-rose-50/30">❌ Allenamenti basati sull'improvvisazione</td>
+                                <td class="p-4 text-emerald-700 bg-emerald-50/30">🟢 Struttura scientifica guidata da opzioni validate</td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 text-rose-700 bg-rose-50/30">❌ Deficit cronico di intensità atletica</td>
+                                <td class="p-4 text-emerald-700 bg-emerald-50/30">🟢 Nuovo Modello Atletico Integrato (HIT e Tecnica)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Meccanismo Operativo: L'allenatore "Ottimizzatore" -->
+        <section class="bg-gradient-to-br from-figc-dark to-blue-900 text-white rounded-3xl p-8 sm:p-12 shadow-md">
+            <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-2">Processo Operativo</span>
+            <h2 class="text-2xl sm:text-3xl font-800 mb-6">Il Meccanismo Operativo: L'Allenatore "Ottimizzatore"</h2>
+            <p class="text-slate-200 font-light mb-8">
+                Per ogni esercizio esistono <strong>4 varianti possibili</strong>. L'allenatore agisce come un ottimizzatore del protocollo: <strong>non crea l'allenamento da zero</strong>, ma seleziona tra le opzioni validate quella ideale per adattarsi al livello specifico del gruppo senza deviare dall'obiettivo macroscopico.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="bg-white/10 backdrop-blur p-5 rounded-2xl border border-white/10">
+                    <span class="text-figc-gold font-bold text-xs uppercase tracking-wider block mb-1">Step 01</span>
+                    <h4 class="font-bold text-base mb-2">Comitato di Esperti</h4>
+                    <p class="text-xs text-slate-300 font-light">Definisce centralmente il calendario degli allenamenti.</p>
+                </div>
+                <div class="bg-white/10 backdrop-blur p-5 rounded-2xl border border-white/10">
+                    <span class="text-figc-gold font-bold text-xs uppercase tracking-wider block mb-1">Step 02</span>
+                    <h4 class="font-bold text-base mb-2">Protocollo Base</h4>
+                    <p class="text-xs text-slate-300 font-light">Stabilisce moduli obbligatori ed esercizi per fascia d'età.</p>
+                </div>
+                <div class="bg-white/10 backdrop-blur p-5 rounded-2xl border border-white/10">
+                    <span class="text-figc-gold font-bold text-xs uppercase tracking-wider block mb-1">Step 03</span>
+                    <h4 class="font-bold text-base mb-2">Scelta tra 4 Varianti</h4>
+                    <p class="text-xs text-slate-300 font-light">L'allenatore seleziona la variante calibrata sul livello del gruppo.</p>
+                </div>
+                <div class="bg-white/10 backdrop-blur p-5 rounded-2xl border border-white/10">
+                    <span class="text-figc-gold font-bold text-xs uppercase tracking-wider block mb-1">Step 04</span>
+                    <h4 class="font-bold text-base mb-2">Obiettivo Macro</h4>
+                    <p class="text-xs text-slate-300 font-light">Eliminazione totale dell'improvvisazione con massima flessibilità.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3.2 Contenuti tecnici obbligatori -->
+        <section class="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-slate-200 space-y-8">
+            <div>
+                <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-2">Paragrafo 3.2</span>
+                <h2 class="text-2xl sm:text-3xl font-800 text-figc-dark mb-4">I 3 Pilastri Tecnici Obbligatori</h2>
+                <p class="text-slate-600 font-light">Gli allenamenti saranno rigorosamente costruiti attorno a tre fondamenta ineludibili per lo sviluppo del calciatore moderno:</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Pilastro 1 -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="w-10 h-10 bg-figc-blue text-white rounded-xl flex items-center justify-center font-bold text-lg mb-4">1</div>
+                        <h3 class="font-bold text-lg text-figc-dark mb-2">Dominio Tecnico Individuale</h3>
+                        <p class="text-xs font-semibold text-figc-gold uppercase tracking-wider mb-3">Priorità assoluta prime età</p>
+                        <ul class="space-y-1 text-xs text-slate-600 mb-4">
+                            <li>&bull; Primo controllo orientato</li>
+                            <li>&bull; Conduzione e biomeccanica del passaggio</li>
+                            <li>&bull; Dribbling</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white p-3 rounded-xl border border-slate-200 text-xs text-slate-700">
+                        <strong>Obiettivo:</strong> Creare fondamenta solide e confidenza assoluta con il pallone.
+                    </div>
+                </div>
+
+                <!-- Pilastro 2 -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="w-10 h-10 bg-figc-blue text-white rounded-xl flex items-center justify-center font-bold text-lg mb-4">2</div>
+                        <h3 class="font-bold text-lg text-figc-dark mb-2">Gioco in Spazi Stretti</h3>
+                        <p class="text-xs font-semibold text-figc-gold uppercase tracking-wider mb-3">Rapidità cognitiva</p>
+                        <ul class="space-y-1 text-xs text-slate-600 mb-4">
+                            <li>&bull; Gestione della pressione avversaria</li>
+                            <li>&bull; Velocità di esecuzione</li>
+                            <li>&bull; Triangolazioni rapide e Rondos evoluti</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white p-3 rounded-xl border border-slate-200 text-xs text-slate-700">
+                        <strong>Obiettivo:</strong> Elevare la velocità di pensiero e precisione sotto stress.
+                    </div>
+                </div>
+
+                <!-- Pilastro 3 -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="w-10 h-10 bg-figc-blue text-white rounded-xl flex items-center justify-center font-bold text-lg mb-4">3</div>
+                        <h3 class="font-bold text-lg text-figc-dark mb-2">Creatività Controllata</h3>
+                        <p class="text-xs font-semibold text-figc-gold uppercase tracking-wider mb-3">Sviluppo del talento</p>
+                        <ul class="space-y-1 text-xs text-slate-600 mb-4">
+                            <li>&bull; Libertà di scelta negli ultimi metri</li>
+                            <li>&bull; Improvvisazione guidata</li>
+                            <li>&bull; Duello individuale 1 contro 1</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white p-3 rounded-xl border border-slate-200 text-xs text-slate-700">
+                        <strong>Obiettivo:</strong> Sviluppare il talento puro per scardinare i blocchi difensivi moderni.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3.3 Sviluppo cognitivo del giocatore -->
+        <section class="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-slate-200 space-y-6">
+            <div>
+                <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-2">Paragrafo 3.3</span>
+                <h2 class="text-2xl sm:text-3xl font-800 text-figc-dark mb-4">Sviluppo Cognitivo del Giocatore</h2>
+                <div class="bg-blue-50/60 border-l-4 border-orange-500 p-6 rounded-r-2xl my-4">
+                    <p class="text-figc-dark font-semibold text-base">
+                        Principio chiave: <strong>Il giocatore deve sapere cosa fare prima di ricevere palla.</strong>
+                    </p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center pt-2">
+                <div class="space-y-4 text-slate-600 font-light">
+                    <h3 class="text-lg font-bold text-figc-dark">Il Giocatore "Proattivo"</h3>
+                    <p>
+                        Il principio cardine è lo sviluppo della <strong>Pre-visione</strong>: il calciatore deve elaborare l'informazione ambientale prima di entrare in possesso della sfera.
+                    </p>
+                    <p>
+                        <strong>Implementazione pratica:</strong> Utilizzo sistemico di Rondos evoluti, giochi a tema e situazioni a complessità crescente per affinare costantemente il <em>Decision Making</em> sotto pressione.
+                    </p>
+                </div>
+                <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200 space-y-3">
+                    <h4 class="font-bold text-figc-dark text-sm uppercase tracking-wider">Componenti cognitive chiave</h4>
+                    <div class="flex items-center space-x-3 bg-white p-3 rounded-xl border border-slate-200 shadow-sm">
+                        <div class="w-8 h-8 rounded-lg bg-figc-blue/10 text-figc-blue flex items-center justify-center font-bold text-sm">01</div>
+                        <span class="text-sm font-semibold text-slate-700">Lettura del gioco e scouting visivo</span>
+                    </div>
+                    <div class="flex items-center space-x-3 bg-white p-3 rounded-xl border border-slate-200 shadow-sm">
+                        <div class="w-8 h-8 rounded-lg bg-figc-blue/10 text-figc-blue flex items-center justify-center font-bold text-sm">02</div>
+                        <span class="text-sm font-semibold text-slate-700">Anticipazione tattica e spaziale</span>
+                    </div>
+                    <div class="flex items-center space-x-3 bg-white p-3 rounded-xl border border-slate-200 shadow-sm">
+                        <div class="w-8 h-8 rounded-lg bg-figc-blue/10 text-figc-blue flex items-center justify-center font-bold text-sm">03</div>
+                        <span class="text-sm font-semibold text-slate-700">Decision Making rapido ed efficace</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3.4 Evoluzione Atletica e Intensità di Gioco -->
+        <section class="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-slate-200 space-y-8">
+            <div>
+                <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-2">Paragrafo 3.4</span>
+                <h2 class="text-2xl sm:text-3xl font-800 text-figc-dark mb-4">Evoluzione Atletica e Intensità di Gioco</h2>
+                <p class="text-slate-600 font-light">
+                    Il calcio italiano soffre storicamente un deficit di Intensità Media e Potenza Metabolica rispetto ai top campionati europei (Premier League, Bundesliga). La soluzione risiede nel superamento dei vecchi metodi.
+                </p>
+            </div>
+
+            <!-- Box Nuovo Modello Atletico Integrato -->
+            <div class="bg-slate-50 border border-slate-200 p-6 sm:p-8 rounded-2xl space-y-6">
+                <h3 class="text-lg font-bold text-figc-dark border-l-4 border-orange-500 pl-4">Il Nuovo Modello Atletico Integrato</h3>
+                <p class="text-slate-600 text-sm font-light">
+                    La preparazione atletica non è più un compartimento stagno, ma viene <strong>fusa indissolubilmente con l'allenamento tecnico</strong>.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-white p-5 rounded-xl border border-slate-200 space-y-2">
+                        <h4 class="font-bold text-figc-dark text-sm flex items-center">
+                            <span class="w-2 h-2 rounded-full bg-orange-500 mr-2"></span> High-Intensity Training (HIT)
+                        </h4>
+                        <p class="text-xs text-slate-600 font-light">
+                            Lavoro intermittente, sprint ripetuti e continui cambi di direzione integrati direttamente all'interno delle sedute di possesso palla.
+                        </p>
+                    </div>
+
+                    <div class="bg-white p-5 rounded-xl border border-slate-200 space-y-2">
+                        <h4 class="font-bold text-figc-dark text-sm flex items-center">
+                            <span class="w-2 h-2 rounded-full bg-orange-500 mr-2"></span> Forza Esplosiva e Funzionale
+                        </h4>
+                        <p class="text-xs text-slate-600 font-light">
+                            Focus mirato su pliometria e accelerazioni brevi per massimizzare la reattività atletica nel breve raggio.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Principio cardine evidenziato -->
+                <div class="bg-amber-50 border border-amber-200 p-4 rounded-xl text-center">
+                    <p class="text-amber-900 font-semibold text-xs sm:text-sm">
+                        ⚡ <strong>Principio d'Integrazione Assoluta:</strong> Nessun carico fisico deve essere privo di una componente tecnica, e nessun esercizio tecnico deve essere eseguito senza la necessaria intensità atletica.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+         <!-- Figura 1 -->
+            <div class="my-6 overflow-hidden rounded-2xl border border-slate-200 shadow-sm bg-slate-100 flex flex-col items-center">
+                <img src="img/Pilastri_Tecnici.jpg" alt="Tabella Età media e impiego dei calciatori" class="w-full max-h-[500px] object-contain hover:scale-105 transition duration-500">
+                    <div class="w-full bg-slate-50 p-3 text-xs text-slate-500 text-center border-t border-slate-100 italic">
+                        <span class="text-figc-blue font-bold">Figura 1.</span> Allenamenti per nuovi Atleti. (Immagine generata con AI)
+                    </div>
+                </div>
+       </div>
+
+       <!-- 5.6 Piattaforme Digitali e Infrastruttura di Scouting unificata -->
+        <section class="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-slate-200 space-y-8">
+            <div>
+                <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-2">Paragrafo 5.6</span>
+                <h2 class="text-2xl sm:text-3xl font-800 text-figc-dark mb-4">Piattaforme Digitali e Infrastruttura di Scouting unificata</h2>
+                <p class="text-slate-600 font-light leading-relaxed">
+                    Considerando l'estensione e la capillarità del movimento calcistico nazionale, la comunicazione capillare e la supervisione diretta di ogni singolo allenatore da parte della struttura federale risultano operativamente impossibili. Per superare questo limite strutturale, la riforma introduce la <strong>Piattaforma Digitale Nazionale Federale (PDNF)</strong>: un ecosistema tecnologico avanzato progettato per automatizzare la diffusione delle linee guida, supportare i tecnici nel lavoro quotidiano, organizzare l'allenamento e azzerare la frammentazione metodologica.
+                </p>
+                <p class="text-slate-600 font-light leading-relaxed mt-4">
+                    La piattaforma si fonda su tre pilastri operativi e funzionali:
+                </p>
+            </div>
+
+            <div class="space-y-6">
+                <!-- Pilastro 1 -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 space-y-3">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-8 h-8 rounded-lg bg-figc-blue text-white flex items-center justify-center font-bold text-sm">1</div>
+                        <h3 class="font-bold text-lg text-figc-dark">Il Sistema Intelligente di Gestione degli Allenamenti</h3>
+                    </div>
+                    <p class="text-slate-600 text-sm font-light">
+                        Al fine di garantire standard qualitativi uniformi in qualsiasi club — dai professionisti ai dilettanti di base —, la piattaforma mette a disposizione dei tecnici un motore di pianificazione guidata.
+                    </p>
+                    <ul class="space-y-2 text-sm text-slate-700 pl-4">
+                        <li>&bull; L'allenatore non deve inventare o improvvisare il programma di seduta: il sistema offre una libreria strutturata e validata scientificamente da cui è possibile scegliere tra quattro opzioni tattico-metodologiche standardizzate (pre-impostate in base alla filosofia federale, scelta da un pool di esperti), per ogni allenamento viene descritto e spiegato in maniera esaustiva e mostrati dei video, per azzerare il rischio fraintendimento.</li>
+                        <li>&bull; Ogni opzione adatta automaticamente i contenuti (esercizi, carichi, complessità cognitiva) all'età e al livello del gruppo squadra, traducendo la teoria federale in pratica di campo immediata ed eseguibile.</li>
+                    </ul>
+                </div>
+
+                <!-- Pilastro 2 -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 space-y-3">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-8 h-8 rounded-lg bg-figc-blue text-white flex items-center justify-center font-bold text-sm">2</div>
+                        <h3 class="font-bold text-lg text-figc-dark">Formazione Continua Profilata e Corsi Online Gratuiti</h3>
+                    </div>
+                    <p class="text-slate-600 text-sm font-light">
+                        La formazione non può essere un evento sporadico, ma un processo continuo e mirato. La PDNF integra un'Academy di e-learning interamente gratuita, strutturata attraverso un algoritmo di profilazione basato sul ruolo e sulla categoria allenata:
+                    </p>
+                    <ul class="space-y-2 text-sm text-slate-700 pl-4">
+                        <li>&bull; <strong>Targetizzazione per fascia d'età e competenza:</strong> L'allenatore accede esclusivamente a contenuti, moduli didattici e linee guida specifici per il suo target di riferimento. Ad esempio, il tecnico della categoria Under 6-10 visualizzerà moduli focalizzati sulla psicomotricità, sulla multisportività e sulla ludodidattica; il tecnico dell'Under 16 accederà a contenuti avanzati di tattica collettiva, transizioni e match analysis.</li>
+                        <li>&bull; <strong>Aggiornamento costante:</strong> Moduli brevi, video-pillole e linee guida sempre accessibili per colmare in tempo reale qualsiasi lacuna formativa legata al contesto territoriale di appartenenza.</li>
+                    </ul>
+                </div>
+
+                <!-- Pilastro 3 -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 space-y-3">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-8 h-8 rounded-lg bg-figc-blue text-white flex items-center justify-center font-bold text-sm">3</div>
+                        <h3 class="font-bold text-lg text-figc-dark">Community e Forum di Condivisione Professionale</h3>
+                    </div>
+                    <p class="text-slate-600 text-sm font-light">
+                        Per rompere l'isolamento operativo in cui spesso operano i tecnici sul territorio, la piattaforma integra uno spazio di networking e supporto reciproco:
+                    </p>
+                    <ul class="space-y-2 text-sm text-slate-700 pl-4">
+                        <li>&bull; <strong>Peer-to-Peer Learning e Forum di Discussione:</strong> Un ambiente protetto in cui gli allenatori possono confrontarsi, condividere varianti di esercizi, richiedere consigli e ricevere pareri.</li>
+                        <li>&bull; <strong>Supporto Tecnico-Federale:</strong> Un canale diretto all'interno del forum in cui i tecnici possono porre quesiti e ricevere indicazioni dai tutor e dai docenti dei quadri federali di Coverciano, creando un ponte bidirezionale permanente tra il centro nevralgico della metodologia e la periferia del movimento.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Navigazione tra le pagine -->
+        <div class="mt-12 flex justify-between items-center">
+            <a href="obiettivo-strategico.html" class="text-sm font-semibold text-figc-blue hover:underline">
+                &larr; 2. Obiettivo Strategico
+            </a>
+            <a href="vivai-obbligatori.html" class="bg-figc-blue hover:bg-blue-800 text-white px-6 py-3 rounded-xl text-sm font-semibold transition shadow-md border-b-2 border-figc-gold">
+                4. Vivai Obbligatori &rarr;
+            </a>
+        </div>
+
+    </main>
+
+    <!-- FOOTER DINAMICO -->
+    <div id="site-footer"></div>
+
+    <script>
+        const cacheBuster = '?v=' + new Date().getTime();
+        fetch('header.html' + cacheBuster)
+            .then(response => response.text())
+            .then(data => { document.getElementById('site-header').innerHTML = data; });
+
+        fetch('footer.html' + cacheBuster)
+            .then(response => response.text())
+            .then(data => { document.getElementById('site-footer').innerHTML = data; });
+    </script>
+
+</body>
+</html>

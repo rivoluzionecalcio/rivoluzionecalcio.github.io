@@ -1,0 +1,313 @@
+﻿<!DOCTYPE html>
+<html lang="it" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riforma della Distribuzione dei Diritti Audiovisivi | Riforma FIGC 2026</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- File CSS esterno unificato -->
+    <link rel="stylesheet" href="style.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        figc: {
+                            blue: '#003399',
+                            dark: '#0B1D3A',
+                            light: '#F4F7FB',
+                            accent: '#0066CC',
+                            gold: '#C5A059',
+                            goldLight: '#E6D5B8'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- MathJax per LaTeX (Formule formali) - CONFIGURAZIONE NECESSARIA -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+
+    <!-- Script Lightbox Immagini -->
+    <script>
+    document.addEventListener("DOMContentLoaded", function() {
+        const modal = document.createElement('div');
+        modal.className = 'image-lightbox-modal';
+        const modalImg = document.createElement('img');
+        modal.appendChild(modalImg);
+        document.body.appendChild(modal);
+
+        const images = document.querySelectorAll('main img');
+
+        images.forEach(img => {
+            img.addEventListener('click', function() {
+                modal.style.display = 'flex';
+                modalImg.src = this.src;
+                document.body.style.overflow = 'hidden';
+            });
+        });
+
+        modal.addEventListener('click', function() {
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        });
+    });
+    </script>
+</head>
+<body class="bg-figc-light text-slate-800 font-sans antialiased">
+
+    <!-- HEADER DINAMICO -->
+    <div id="site-header"></div>
+
+    <!-- Hero della Pagina -->
+    <section class="bg-gradient-to-r from-figc-dark via-figc-blue to-blue-900 text-white py-16 border-b-4 border-figc-gold">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="text-xs font-bold uppercase tracking-widest text-figc-gold mb-3 block">Capitolo 8 &bull; Riforma Commerciale</span>
+            <h1 class="text-3xl sm:text-5xl font-800 tracking-tight mb-4">Riforma della Distribuzione dei Diritti Audiovisivi</h1>
+            <p class="text-slate-200 text-base sm:text-lg font-light max-w-2xl mx-auto">
+                Trasformare i diritti audiovisivi da mera redistribuzione di cassa a leva strategica per orientare il comportamento dei club verso l'eccellenza formativa.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contenuto Principale -->
+    <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-16">
+        
+        <!-- 8.1 & 8.2 Introduzione e Struttura del Nuovo Modello -->
+        <section class="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-slate-200 space-y-8">
+            <div>
+                <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-2">Paragrafo 8.1 & 8.2</span>
+                <h2 class="text-2xl sm:text-3xl font-800 text-figc-dark mb-4">Verso una Distribuzione Strategica</h2>
+                <p class="text-slate-600 font-light mb-6">
+                    Il modello attuale di ripartizione, basato su bacino d'utenza e risultati storici, riflette dinamiche di mercato statiche. La riforma propone di trasformare i diritti audiovisivi da mera redistribuzione di cassa a leva strategica per orientare il comportamento dei club verso l'eccellenza formativa.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-3">
+                    <span class="font-bold text-figc-blue text-sm block">1. Quota di Stabilità (40%)</span>
+                    <p class="text-xs text-slate-600 font-light leading-relaxed">Distribuita equamente tra i club per garantire la sostenibilità operativa minima.</p>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-3">
+                    <span class="font-bold text-figc-blue text-sm block">2. Quota Meritocratica (30%)</span>
+                    <p class="text-xs text-slate-600 font-light leading-relaxed">Basata sulla posizione in classifica e performance stagionali.</p>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-3">
+                    <span class="font-bold text-figc-blue text-sm block">3. Quota Strategica (30%)</span>
+                    <p class="text-xs text-slate-600 font-light leading-relaxed">Riservata ai club che contribuiscono attivamente alla crescita del patrimonio tecnico nazionale.</p>
+                </div>
+            </div>
+        </section>
+
+                    <!-- Figura / Banner Modello Portoghese -->
+            <div class="overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 flex flex-col items-center shadow-sm">
+                <img src="img/DirittiTV.png" alt="La Nuova Struttura di Ripartizione dei Diritti TV" class="w-full max-h-[500px] object-contain hover:scale-[1.02] transition duration-500 p-2 cursor-pointer">
+                <div class="w-full bg-white p-4 text-xs text-slate-500 text-center border-t border-slate-100 font-medium">
+                    <span class="text-figc-blue font-bold">Figura 1.</span> La Nuova Struttura di Ripartizione dei Diritti TV.<span class="italic text-slate-400">(Immagine generata con AI)</span>
+                </div>
+            </div>
+
+        <!-- 8.3 Il Talent Index e Coefficienti LaTeX -->
+        <section class="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-slate-200 space-y-8">
+            <div>
+                <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-2">Paragrafo 8.3</span>
+                <h2 class="text-2xl sm:text-3xl font-800 text-figc-dark mb-4">Il "Talent Index": L'Indicatore di Minutaggio</h2>
+                <p class="text-slate-600 font-light mb-6">
+                    L'elemento centrale della quota strategica è il Minutaggio Qualificato. Il fondo viene ripartito proporzionalmente all'impiego di:
+                </p>
+                <ul class="list-disc list-inside text-xs sm:text-sm text-slate-600 font-light space-y-2 mb-6">
+                    <li><strong>Talenti in Formazione (U23):</strong> Massima premialità per l'inserimento immediato in prima squadra.</li>
+                    <li><strong>Talenti Consolidati (U24-U26):</strong> Incentivi specifici per evitare il "drop-out" post-primavera e favorire la stabilizzazione dell'atleta nel massimo campionato.</li>
+                    <li><strong>Club-Trained Players:</strong> Atleti formati nel vivaio del club per almeno 3 anni tra i 15 e i 21 anni (moltiplicatore di fedeltà).</li>
+                </ul>
+            </div>
+
+<!-- Box Coefficienti LaTeX -->
+            <div class="bg-gradient-to-br from-figc-dark to-blue-900 text-white p-6 sm:p-8 rounded-2xl shadow-md space-y-6">
+                <h3 class="text-lg font-bold text-figc-gold text-center">Legenda dei Coefficienti del Talent Index</h3>
+                
+                <div class="bg-white/10 backdrop-blur p-6 rounded-xl border border-white/20 text-center space-y-4">
+                    <div class="text-sm sm:text-base font-medium text-slate-200 mb-4">
+                        Il fondo viene ponderato attraverso l'interazione tra minuti giocati, coefficiente d'età e moltiplicatore di vivaio:
+                    </div>
+                    <!-- Display Formula LaTeX -->
+                    <div class="text-xl sm:text-2xl font-bold tracking-wider text-figc-gold overflow-x-auto py-2">
+                        $${Reward}_{club}\! =\sum_{i=1}^{n} \left({Min}_{i}\! \cdot K_{age\! }\cdot K_{v\! }\right)$$
+                    </div>
+                </div>
+
+                <div class="text-xs text-slate-300 font-light space-y-2 max-w-lg mx-auto">
+                    <p>&bull; ${Min}_{i}$: Minuti effettivi giocati dal singolo atleta italiano.</p>
+                    <p>&bull; $K_{age\! }$: Coefficiente legato all'età (es. per U21, per U23, per U26).</p>
+                    <p>&bull; $K_{v\! }$: Moltiplicatore di valorizzazione per i giocatori provenienti dal proprio vivaio (es. sul valore base).</p>
+                </div>
+            </div>
+
+            <div class="space-y-4 text-xs sm:text-sm text-slate-600 font-light">
+                <p class="leading-relaxed">
+                    Questo sistema rende l'impiego di un giovane italiano non più una necessità di emergenza, ma un profitto economico immediato.
+                </p>
+                
+                <h3 class="text-lg font-bold text-figc-dark pt-2">Logica dell'Estensione agli Under 26</h3>
+                <p class="leading-relaxed">
+                    L'inclusione della fascia 24-26 anni risponde a tre necessità sistemiche:
+                </p>
+                <ul class="list-disc list-inside space-y-2 pl-2">
+                    <li><strong>Protezione dell'Investimento:</strong> Molti club investono nei giovani fino ai 21 anni, per poi cederli o sostituirli con "usato sicuro" estero. Incentivare gli U26 significa proteggere l'investimento formativo fino alla piena maturità sportiva.</li>
+                    <li><strong>Competitività della Nazionale:</strong> Il picco prestazionale medio di un calciatore europeo si attesta tra i 24 e i 28 anni. Garantire il minutaggio in questa fase significa fornire al Commissario Tecnico atleti con un alto bagaglio di esperienza reale.</li>
+                    <li><strong>Sostenibilità del Mercato Interno:</strong> Rendere conveniente l'impiego di un venticinquenne italiano rispetto a un pari ruolo estero incentiva gli scambi tra club nazionali, mantenendo la ricchezza (i diritti TV) all'interno del sistema Italia.</li>
+                </ul>
+
+                <p class="leading-relaxed pt-2">
+                    Con questo sistema, il bilancio di un club non dipende più solo dalle plusvalenze (spesso aleatorie), ma da un flusso di cassa garantito derivante dalla gestione tecnica della rosa.
+                </p>
+
+                <div class="bg-slate-50 border border-slate-200 p-5 rounded-2xl">
+                    <strong class="text-figc-blue block mb-1">Principio Finanziario e Tecnico</strong>
+                    Un allenatore che sceglie di schierare una spina dorsale di giocatori italiani tra i 20 e i 26 anni sta, di fatto, generando un attivo finanziario certo per la società, indipendentemente dal risultato della singola partita.
+                </div>
+            </div>
+        </section>
+
+        <!-- 8.4 Indicatori di Qualità del Prodotto (KPI Secondari) -->
+        <section class="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-slate-200 space-y-6">
+            <div>
+                <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-2">Paragrafo 8.4</span>
+                <h2 class="text-2xl sm:text-3xl font-800 text-figc-dark mb-4">Indicatori di Qualità del Prodotto (KPI Secondari)</h2>
+                <p class="text-slate-600 font-light mb-6">
+                    Al fine di aumentare l'attrattività internazionale del campionato, una frazione della quota strategica è legata all'Intensità di Gioco:
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-2">
+                    <span class="font-bold text-figc-blue text-sm block">Tempo Effettivo</span>
+                    <p class="text-xs text-slate-600 font-light">Premialità per i club che riducono i tempi morti.</p>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-2">
+                    <span class="font-bold text-figc-blue text-sm block">Indice di Offensività</span>
+                    <p class="text-xs text-slate-600 font-light">Volume di occasioni create e reti segnate, per incentivare un calcio proattivo.</p>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-2">
+                    <span class="font-bold text-figc-blue text-sm block">Numero di reti segnate</span>
+                    <p class="text-xs text-slate-600 font-light">Premiare le squadre che puntano su un gioco offensivo migliora l’interesse verso tutta la serie A e serve a migliorare l’attrattività del campionato.</p>
+                </div>
+            </div>
+        </section>
+
+                    <!-- Figura / Banner Modello Portoghese -->
+            <div class="overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 flex flex-col items-center shadow-sm">
+                <img src="img/KPI.png" alt="KPI secondari di qualità del Prodotto" class="w-full max-h-[500px] object-contain hover:scale-[1.02] transition duration-500 p-2 cursor-pointer">
+                <div class="w-full bg-white p-4 text-xs text-slate-500 text-center border-t border-slate-100 font-medium">
+                    <span class="text-figc-blue font-bold">Figura 2.</span> KPI secondari di qualità del Prodotto.<span class="italic text-slate-400">(Immagine generata con AI)</span>
+                </div>
+            </div>
+
+        <!-- 8.5 Integrazione con il Sistema di Compensazione Retrocessione -->
+        <section class="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-slate-200 space-y-8">
+            <div>
+                <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-2">Paragrafo 8.5</span>
+                <h2 class="text-2xl sm:text-3xl font-800 text-figc-dark mb-4">Integrazione con il Sistema di Compensazione (Paracadute)</h2>
+                <p class="text-slate-600 font-light mb-6">
+                    Integrando la Quota Incentivante con il cosiddetto "Paracadute" (compensazione per la retrocessione), trasformiamo il rischio in opportunità. Il modello di distribuzione dei diritti audiovisivi deve essere integrato con il meccanismo di compensazione per la retrocessione. L'obiettivo è ribaltare il paradigma: la retrocessione non deve essere un fallimento totale se il club ha generato valore per il sistema nazionale. Proponiamo che il sistema di compensazione non sia più una cifra fissa basata sull'anzianità, ma una variabile legata alla produttività tecnica.
+                </p>
+            </div>
+
+            <!-- Tabella Comparativa Club A vs Club B -->
+            <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                    <thead>
+                        <tr class="bg-figc-dark text-white border-b-2 border-figc-gold">
+                            <th class="p-4 font-bold">Caratteristica</th>
+                            <th class="p-4 font-bold">Club A (Conservativo)</th>
+                            <th class="p-4 font-bold">Club B (Riformista)</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-200 text-slate-600 font-light">
+                        <tr class="bg-slate-50/50 hover:bg-slate-50">
+                            <td class="p-4 font-bold text-figc-blue">Strategia</td>
+                            <td class="p-4">Solo stranieri esperti, difesa a oltranza.</td>
+                            <td class="p-4">5-6 Italiani U26 titolari, calcio offensivo.</td>
+                        </tr>
+                        <tr class="hover:bg-slate-50">
+                            <td class="p-4 font-bold text-figc-blue">Risultato</td>
+                            <td class="p-4">Retrocesso</td>
+                            <td class="p-4">Retrocesso</td>
+                        </tr>
+                        <tr class="bg-slate-50/50 hover:bg-slate-50">
+                            <td class="p-4 font-bold text-figc-blue">Diritti TV (Stagionali)</td>
+                            <td class="p-4">Prende solo la quota fissa e meritocratica.</td>
+                            <td class="p-4">Incassa i bonus per il Talent Index e Tempo Effettivo.</td>
+                        </tr>
+                        <tr class="hover:bg-slate-50">
+                            <td class="p-4 font-bold text-figc-blue">Paracadute</td>
+                            <td class="p-4">Riceve solo la quota base ($Q_b$).</td>
+                            <td class="p-4">Riceve la quota base + Bonus Giovani + Indicatori di qualità</td>
+                        </tr>
+                        <tr class="bg-slate-50/50 hover:bg-slate-50">
+                            <td class="p-4 font-bold text-figc-blue">Impatto Finanziario</td>
+                            <td class="p-4">Rischio fallimento o smantellamento.</td>
+                            <td class="p-4">Bilancio sano, asset giovani pronti per la B o la vendita.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-4">
+                <span class="font-bold text-figc-dark text-sm block">Il Ribaltamento della Convenienza Economica</span>
+                <p class="text-xs sm:text-sm text-slate-600 font-light leading-relaxed">
+                    Grazie a questo sistema, il Club B (che fa giocare giovani) può arrivare a incassare più soldi dai diritti TV e dal paracadute rispetto a un club che si salva all'ultima giornata (es. il Club A) ma che ha ignorato totalmente la valorizzazione dei talenti nazionali.
+                </p>
+                <div class="space-y-2 text-xs text-slate-600 font-light">
+                    <p>&bull; <strong>Riduzione del Rischio Tecnico:</strong> Se l'allenatore sa che far giocare un U21 garantisce un introito certo alla società, sarà più propenso a farlo anche in partite delicate.</p>
+                    <p>&bull; <strong>Patrimonializzazione:</strong> Il Club B retrocede con giocatori italiani di 22-24 anni il cui valore è cresciuto. Il Club A retrocede con giocatori con un’età alta senza mercato, aumentando il deficit.</p>
+                    <p>&bull; <strong>Incentivo al Gioco Spettacolare:</strong> Premiando il "volume di occasioni create" e il "ritmo di gioco", la squadra che retrocede "giocando bene" viene aiutata economicamente, poiché ha contribuito a rendere il prodotto Serie A più vendibile all'estero.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Navigazione tra le pagine -->
+        <div class="mt-12 flex justify-between items-center">
+            <a href="sostenibilità-economica.html" class="text-sm font-semibold text-figc-blue hover:underline">
+                &larr; 7. Sostenibilità Economica
+            </a>
+            <a href="infrastrutture-base.html" class="bg-figc-blue hover:bg-blue-800 text-white px-6 py-3 rounded-xl text-sm font-semibold transition shadow-md border-b-2 border-figc-gold">
+                9. Infrastrutture di Base e Funzione Sociale &rarr;
+            </a>
+        </div>
+
+    </main>
+
+    <!-- FOOTER DINAMICO -->
+    <div id="site-footer"></div>
+
+    <!-- Script di caricamento componenti -->
+    <script>
+        const cacheBuster = '?v=' + new Date().getTime();
+        fetch('header.html' + cacheBuster)
+            .then(response => response.text())
+            .then(data => { document.getElementById('site-header').innerHTML = data; });
+
+        fetch('footer.html' + cacheBuster)
+            .then(response => response.text())
+            .then(data => { document.getElementById('site-footer').innerHTML = data; });
+    </script>
+
+</body>
+</html>

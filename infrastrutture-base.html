@@ -1,0 +1,327 @@
+﻿<!DOCTYPE html>
+<html lang="it" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infrastrutture di Base e Funzione Sociale | Riforma FIGC 2026</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- File CSS esterno unificato -->
+    <link rel="stylesheet" href="style.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        figc: {
+                            blue: '#003399',
+                            dark: '#0B1D3A',
+                            light: '#F4F7FB',
+                            accent: '#0066CC',
+                            gold: '#C5A059',
+                            goldLight: '#E6D5B8'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- MathJax per LaTeX (Formule formali) - CONFIGURAZIONE NECESSARIA -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+
+    <!-- Script Lightbox Immagini -->
+    <script>
+    document.addEventListener("DOMContentLoaded", function() {
+        const modal = document.createElement('div');
+        modal.className = 'image-lightbox-modal';
+        const modalImg = document.createElement('img');
+        modal.appendChild(modalImg);
+        document.body.appendChild(modal);
+
+        const images = document.querySelectorAll('main img');
+
+        images.forEach(img => {
+            img.addEventListener('click', function() {
+                modal.style.display = 'flex';
+                modalImg.src = this.src;
+                document.body.style.overflow = 'hidden';
+            });
+        });
+
+        modal.addEventListener('click', function() {
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        });
+    });
+    </script>
+</head>
+<body class="bg-figc-light text-slate-800 font-sans antialiased">
+
+    <!-- HEADER DINAMICO -->
+    <div id="site-header"></div>
+
+    <!-- Hero della Pagina -->
+    <section class="bg-gradient-to-r from-figc-dark via-figc-blue to-blue-900 text-white py-16 border-b-4 border-figc-gold">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="text-xs font-bold uppercase tracking-widest text-figc-gold mb-3 block">Capitolo 9 &bull; Infrastrutture e Territorio</span>
+            <h1 class="text-3xl sm:text-5xl font-800 tracking-tight mb-4">Infrastrutture di Base e Funzione Sociale: Il "Ritorno al Campo"</h1>
+            <p class="text-slate-200 text-base sm:text-lg font-light max-w-2xl mx-auto">
+                Garantire l'accesso universale al gioco del calcio come diritto sportivo, sociale e primo stadio della formazione d'élite.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contenuto Principale -->
+    <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-16">
+        
+        
+           <!-- Figura / Banner Modello Portoghese -->
+            <div class="overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 flex flex-col items-center shadow-sm">
+                <img src="img/bambini.png" alt="Gioco Spontaneo" class="w-full max-h-[500px] object-contain hover:scale-[1.02] transition duration-500 p-2 cursor-pointer">
+                <div class="w-full bg-white p-4 text-xs text-slate-500 text-center border-t border-slate-100 font-medium">
+                    <span class="text-figc-blue font-bold">Figura 1.</span> Gioco Spontaneo.<span class="italic text-slate-400">(Immagine generata con AI)</span>
+                </div>
+            </div>
+
+        <!-- 9.1 Il Gioco Spontaneo come Asset Tecnico -->
+        <section class="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-slate-200 space-y-8">
+            <div>
+                <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-2">Paragrafo 9.1</span>
+                <h2 class="text-2xl sm:text-3xl font-800 text-figc-dark mb-4">Il Gioco Spontaneo come Asset Tecnico</h2>
+                <p class="text-slate-600 font-light mb-6">
+                    Lo sviluppo del talento calcistico non dipende esclusivamente da strutture professionistiche, accademie e programmi federali. Esiste una dimensione fondamentale, spesso trascurata, che costituisce la base del sistema: 
+                </p>
+                                                     <!-- Obiettivo dichiarato -->
+                <div class="bg-blue-50/60 border-l-4 border-orange-500 p-6 rounded-r-2xl my-6">
+                    <p class="text-figc-dark font-semibold text-sm sm:text-base leading-relaxed">
+                       il gioco spontaneo
+                    </p>
+                </div>
+
+                <p class="text-slate-600 font-light mb-6">
+                Il calcio, prima di essere disciplina organizzata, è un fenomeno sociale e culturale, che nasce e si sviluppa nei contesti informali, portando bambini e ragazzi a giocare per ore con una forte componente di socialità.
+                </p>
+                <div class="bg-blue-50/60 border-l-4 border-figc-blue p-4 rounded-r-xl text-xs text-slate-700 mb-6">
+                    <strong>Nota istituzionale:</strong> Questo punto della riforma non tocca direttamente la FIGC ma è a discrezione di ogni organo di governo locale.
+                </div>
+                <p class="text-slate-600 font-light mb-6">
+                    La riforma riconosce nel gioco libero e non strutturato il primo stadio della formazione d'élite. La scomparsa del "calcio di strada" ha privato il talento italiano di creatività, intuizione e capacità di problem solving in situazioni non codificate.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-3">
+                    <span class="font-bold text-figc-blue text-sm block">Vantaggi del Gioco Libero</span>
+                    <ul class="text-xs text-slate-600 font-light space-y-2">
+                        <li class="flex items-start gap-2"><span class="text-figc-blue font-bold">&bull;</span> <span>Sviluppo naturale della tecnica</span></li>
+                        <li class="flex items-start gap-2"><span class="text-figc-blue font-bold">&bull;</span> <span>Miglioramento della creatività</span></li>
+                        <li class="flex items-start gap-2"><span class="text-figc-blue font-bold">&bull;</span> <span>Autonomia decisionale</span></li>
+                        <li class="flex items-start gap-2"><span class="text-figc-blue font-bold">&bull;</span> <span>Adattamento a situazioni non strutturate</span></li>
+                    </ul>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-3">
+                    <span class="font-bold text-figc-blue text-sm block">Caratteristiche Distintive</span>
+                    <ul class="text-xs text-slate-600 font-light space-y-2">
+                        <li class="flex items-start gap-2"><span class="text-figc-blue font-bold">&bull;</span> <span>Non è vincolato da schemi tattici rigidi</span></li>
+                        <li class="flex items-start gap-2"><span class="text-figc-blue font-bold">&bull;</span> <span>Non è guidato da istruzioni esterne</span></li>
+                        <li class="flex items-start gap-2"><span class="text-figc-blue font-bold">&bull;</span> <span>Stimola la sperimentazione continua</span></li>
+                        <li class="flex items-start gap-2"><span class="text-figc-blue font-bold">&bull;</span> <span>Favorisce dribbling, intuizione e improvvisazione</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9.2 Problema Strutturale in Italia -->
+        <section class="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-slate-200 space-y-8">
+            <div>
+                <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-2">Paragrafo 9.2</span>
+                <h2 class="text-2xl sm:text-3xl font-800 text-figc-dark mb-4">Problema Strutturale in Italia</h2>
+                <p class="text-slate-600 font-light mb-6">
+                    Nel contesto italiano si osserva una progressiva riduzione degli spazi destinati al gioco libero, causata da:
+                </p>
+                <ul class="list-disc list-inside text-xs sm:text-sm text-slate-600 font-light space-y-2 mb-6 pl-2">
+                    <li>Carenza di campi accessibili nei centri urbani.</li>
+                    <li>Strutture esistenti spesso in stato di degrado e abbandono.</li>
+                    <li>Limitazioni di accesso dovute a orari restrittivi, costi elevati e gestione privata esclusiva.</li>
+                </ul>
+                <div class="bg-red-50 border border-red-100 p-5 rounded-2xl text-xs text-red-900 space-y-1">
+                    <strong class="block font-bold">Conseguenze sul sistema:</strong>
+                    <p>Riduzione del tempo di gioco spontaneo, minore esposizione dei giovani al calcio non strutturato e perdita di una componente fondamentale dello sviluppo tecnico.</p>
+                </div>
+            </div>
+
+            <div class="bg-gradient-to-r from-blue-50 to-indigo-50/40 border-l-4 border-figc-gold p-6 rounded-r-2xl shadow-sm">
+                <p class="text-xs font-bold text-figc-gold uppercase tracking-wider mb-1">Obiettivo Strategico</p>
+                <p class="text-figc-dark font-semibold text-sm sm:text-base">
+                    Garantire l’accesso universale al gioco del calcio come diritto sportivo e sociale.
+                </p>
+            </div>
+        </section>
+
+        <!-- 9.3 Proposta Operativa -->
+        <section class="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-slate-200 space-y-8">
+            <div>
+                <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-2">Paragrafo 9.3</span>
+                <h2 class="text-2xl sm:text-3xl font-800 text-figc-dark mb-4">Proposta Operativa e Piano Nazionale</h2>
+                <p class="text-slate-600 font-light mb-6">
+                    Si propone un piano nazionale per la diffusione capillare di infrastrutture di base. L'obiettivo minimo prevede che:
+                </p>
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 text-center mb-6">
+                    <div class="bg-slate-50 border border-slate-200 p-4 rounded-xl text-xs text-slate-700 font-medium">Ogni quartiere urbano</div>
+                    <div class="bg-slate-50 border border-slate-200 p-4 rounded-xl text-xs text-slate-700 font-medium">Ogni comunità locale</div>
+                    <div class="bg-slate-50 border border-slate-200 p-4 rounded-xl text-xs text-slate-700 font-medium">Ogni parrocchia o centro aggregativo</div>
+                    <div class="bg-slate-50 border border-slate-200 p-4 rounded-xl text-xs text-slate-700 font-medium">Ogni scuola</div>
+                </div>
+                <p class="text-slate-600 font-light mb-4">
+                    dovrebbe essere dotato di almeno un campo da calcio funzionale, sicuro e accessibile. I campi dovrebbero rispettare criteri minimi di qualità:
+                </p>
+                <ul class="list-disc list-inside text-xs sm:text-sm text-slate-600 font-light space-y-2 pl-2">
+                    <li>Superficie adeguata (erba sintetica o naturale).</li>
+                    <li>Manutenzione costante nel tempo.</li>
+                    <li>Sicurezza strutturale certificata.</li>
+                    <li>Accessibilità gratuita o calmierata.</li>
+                </ul>
+                <p class="text-xs text-slate-500 font-light mt-4 italic">
+                    Non è richiesto un livello professionistico, ma condizioni dignitose che favoriscano l’utilizzo quotidiano.
+                </p>
+            </div>
+        </section>
+
+        <!-- 9.4 Small-Sided Games (SSG): L'Agente Formativo Silenzioso -->
+        <section class="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-slate-200 space-y-8">
+            <div>
+                <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-2">Paragrafo 9.4</span>
+                <h2 class="text-2xl sm:text-3xl font-800 text-figc-dark mb-4">Small-Sided Games (SSG): L'Agente Formativo Silenzioso</h2>
+                <p class="text-slate-600 font-light mb-6">
+                    I campi devono rispettare criteri di qualità che favoriscano l'alto coinvolgimento tecnico. Oltre alla sicurezza strutturale, la progettazione deve prevedere spazi specifici per gli <strong>Small-Sided Games (SSG)</strong>, ovvero campi di dimensioni ridotte destinati al 3vs3 o 4vs4.
+                </p>
+            </div>
+
+            <!-- Box Formula LaTeX SSG -->
+            <div class="bg-gradient-to-br from-figc-dark to-blue-900 text-white p-6 sm:p-8 rounded-2xl shadow-md space-y-6">
+                <h3 class="text-lg font-bold text-figc-gold text-center">Densità Tecnica (Vision 2000 - Belgio/Portogallo)</h3>
+                
+                <div class="bg-white/10 backdrop-blur p-6 rounded-xl border border-white/20 text-center space-y-4">
+                    <div class="text-sm sm:text-base font-medium text-slate-200 mb-2">
+                        Formula della Densità Tecnica ($D_t$):
+                    </div>
+                    <!-- Display Formula LaTeX -->
+                    <div class="text-xl sm:text-2xl font-bold tracking-wider text-figc-gold overflow-x-auto py-2">
+                        $$D_t = \frac{\sum C_b}{t}$$
+                    </div>
+                </div>
+
+                <div class="text-xs text-slate-300 font-light space-y-2 max-w-lg mx-auto">
+                    <p>&bull; $\sum C_b$ (Sommatoria dei Contatti con il Pallone): Numero totale di interazioni dirette del singolo giocatore con la palla (passaggi, controlli, dribbling, tiri).</p>
+                    <p>&bull; $t$ (Tempo Totale di Gioco): Durata della sessione o della partita espressa in minuti.</p>
+                    <p>&bull; $D_t$ (Densità Tecnica): Frequenza di gesti tecnici compiuti nell'unità di tempo.</p>
+                </div>
+            </div>
+
+            <div class="bg-slate-50 border border-slate-200 p-5 rounded-2xl text-xs sm:text-sm text-slate-600 font-light">
+                In un campo ridotto, la frequenza di <em>decision-making</em> e i tocchi di palla aumentano del 500% rispetto al match tradizionale, accelerando i processi di apprendimento motorio e cognitivo.
+            </div>
+        </section>
+
+        <!-- 9.5 Piano Nazionale di Infrastrutturazione Capillare -->
+        <section class="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-slate-200 space-y-6">
+            <div>
+                <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-2">Paragrafo 9.5</span>
+                <h2 class="text-2xl sm:text-3xl font-800 text-figc-dark mb-4">Piano Nazionale di Infrastrutturazione Capillare</h2>
+                <p class="text-slate-600 font-light mb-6">
+                    Si propone un piano d'azione in collaborazione con Enti Locali e FIGC per garantire:
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-2">
+                    <span class="font-bold text-figc-blue text-sm block">Accessibilità Totale</span>
+                    <p class="text-xs text-slate-600 font-light">Un campo funzionale e sicuro in ogni quartiere o parrocchia.</p>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-2">
+                    <span class="font-bold text-figc-blue text-sm block">Manutenzione Dinamica</span>
+                    <p class="text-xs text-slate-600 font-light">Utilizzo di superfici in erba sintetica di ultima generazione per regolarità e durata.</p>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-2">
+                    <span class="font-bold text-figc-blue text-sm block">Modello "Open"</span>
+                    <p class="text-xs text-slate-600 font-light">Sistemi di prenotazione digitale per l'apertura 365 giorni l'anno, bilanciando scuole calcio e pratica libera.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9.6 Inclusione Sociale e Impatto Culturale -->
+        <section class="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-slate-200 space-y-8">
+            <div>
+                <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-2">Paragrafo 9.6</span>
+                <h2 class="text-2xl sm:text-3xl font-800 text-figc-dark mb-4">Inclusione Sociale e Impatto Culturale</h2>
+                <p class="text-slate-600 font-light mb-6">
+                    Il calcio ritorna a diventare uno strumento di integrazione, uno spazio di aggregazione e un'opportunità educativa fondamentale per i giovani.
+                </p>
+            </div>
+
+            <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-4">
+                <span class="font-bold text-figc-dark text-sm block">Il Recupero della Dimensione Storica</span>
+                <p class="text-xs sm:text-sm text-slate-600 font-light leading-relaxed">
+                    Il rafforzamento del gioco spontaneo consente di recuperare le radici del calcio italiano:
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-3 pt-1">
+                    <div class="bg-white p-3.5 rounded-xl border border-slate-200 text-xs text-slate-700 shadow-sm">
+                        <span class="font-bold text-figc-blue block mb-1">&bull; Calcio di Strada</span>
+                        <span>La dimensione informale e pura della competizione.</span>
+                    </div>
+                    <div class="bg-white p-3.5 rounded-xl border border-slate-200 text-xs text-slate-700 shadow-sm">
+                        <span class="font-bold text-figc-blue block mb-1">&bull; Formazione Informale</span>
+                        <span>Autogestione e crescita motoria senza costrizioni.</span>
+                    </div>
+                    <div class="bg-white p-3.5 rounded-xl border border-slate-200 text-xs text-slate-700 shadow-sm">
+                        <span class="font-bold text-figc-blue block mb-1">&bull; Passione Pura</span>
+                        <span>Il divertimento come motore principale dell'attività sportiva.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Navigazione tra le pagine -->
+        <div class="mt-12 flex justify-between items-center">
+            <a href="diritti-audiovisivi.html" class="text-sm font-semibold text-figc-blue hover:underline">
+                &larr; 8. Diritti Televisiva
+            </a>
+            <a href="finale.html" class="bg-figc-blue hover:bg-blue-800 text-white px-6 py-3 rounded-xl text-sm font-semibold transition shadow-md border-b-2 border-figc-gold">
+                10. Risultato Finale &rarr;
+            </a>
+        </div>
+
+    </main>
+
+    <!-- FOOTER DINAMICO -->
+    <div id="site-footer"></div>
+
+    <!-- Script di caricamento componenti -->
+    <script>
+        const cacheBuster = '?v=' + new Date().getTime();
+        fetch('header.html' + cacheBuster)
+            .then(response => response.text())
+            .then(data => { document.getElementById('site-header').innerHTML = data; });
+
+        fetch('footer.html' + cacheBuster)
+            .then(response => response.text())
+            .then(data => { document.getElementById('site-footer').innerHTML = data; });
+    </script>
+
+</body>
+</html>

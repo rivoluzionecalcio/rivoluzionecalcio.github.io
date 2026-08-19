@@ -1,0 +1,442 @@
+﻿<!DOCTYPE html>
+<html lang="it" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sostenibilità Economica e Regolazione Finanziaria | Riforma FIGC 2026</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- File CSS esterno unificato -->
+    <link rel="stylesheet" href="style.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        figc: {
+                            blue: '#003399',
+                            dark: '#0B1D3A',
+                            light: '#F4F7FB',
+                            accent: '#0066CC',
+                            gold: '#C5A059',
+                            goldLight: '#E6D5B8'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- MathJax per LaTeX (Formule formali) - CONFIGURAZIONE NECESSARIA -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+
+    <!-- Script Lightbox Immagini -->
+    <script>
+    document.addEventListener("DOMContentLoaded", function() {
+        const modal = document.createElement('div');
+        modal.className = 'image-lightbox-modal';
+        const modalImg = document.createElement('img');
+        modal.appendChild(modalImg);
+        document.body.appendChild(modal);
+
+        const images = document.querySelectorAll('main img');
+
+        images.forEach(img => {
+            img.addEventListener('click', function() {
+                modal.style.display = 'flex';
+                modalImg.src = this.src;
+                document.body.style.overflow = 'hidden';
+            });
+        });
+
+        modal.addEventListener('click', function() {
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        });
+    });
+    </script>
+</head>
+<body class="bg-figc-light text-slate-800 font-sans antialiased">
+
+    <!-- HEADER DINAMICO -->
+    <div id="site-header"></div>
+
+    <!-- Hero della Pagina -->
+    <section class="bg-gradient-to-r from-figc-dark via-figc-blue to-blue-900 text-white py-16 border-b-4 border-figc-gold">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="text-xs font-bold uppercase tracking-widest text-figc-gold mb-3 block">Capitolo 7 &bull; Sostenibilità e Regolazione</span>
+            <h1 class="text-3xl sm:text-5xl font-800 tracking-tight mb-4">Sostenibilità Economica e Regolazione Finanziaria</h1>
+            <p class="text-slate-200 text-base sm:text-lg font-light max-w-2xl mx-auto">
+                Dalla programmazione a breve termine alla valorizzazione del talento: un modello economico dinamico basato su disciplina finanziaria, incentivi strutturali e stabilità di lungo periodo.
+            </p>
+        </div>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-16">
+
+        <!-- 7. Sostenibilità Economica e Regolazione Finanziaria -->
+        <section class="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-slate-200 space-y-10">
+            
+            <!-- 7.1 Introduzione -->
+            <div class="space-y-4">
+                <div>
+                    <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-2">Paragrafo 7.1 & 7.2</span>
+                    <h2 class="text-2xl sm:text-3xl font-800 text-figc-dark mb-4">Sostenibilità Economica e Regolazione Finanziaria</h2>
+                    <p class="text-slate-600 font-light leading-relaxed mb-4">
+                        La stabilità finanziaria non è un mero requisito burocratico, ma la precondizione per la programmazione tecnica. Un sistema in deficit cronico è costretto a una visione a breve termine (risultato immediato), che inevitabilmente sacrifica lo sviluppo del talento interno.
+                    </p>
+                </div>
+
+                <div class="bg-gradient-to-r from-blue-50 to-indigo-50/40 border-l-4 border-figc-gold p-6 rounded-r-2xl shadow-sm">
+                    <p class="text-xs font-bold text-figc-gold uppercase tracking-wider mb-1">Obiettivo della Riforma</p>
+                    <p class="text-figc-dark font-semibold text-sm sm:text-base leading-relaxed">
+                        Transizione verso un modello dove la produzione di talento è il motore della stabilità economica. I club devono generare valore sportivo ed economico attraverso la formazione, l’impiego e la valorizzazione dei giocatori.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 7.2 Il Ciclo Virtuoso del Modello Portoghese -->
+            <div class="space-y-6">
+                <div>
+                    <h3 class="text-xl font-bold text-figc-dark mb-2">Il "Ciclo Virtuoso" del Modello Portoghese</h3>
+                    <p class="text-slate-600 font-light text-xs sm:text-sm leading-relaxed">
+                        Si propone l'adozione di un sistema di <strong>Player Trading</strong> strutturato, basato su un'economia circolare del talento:
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-3 relative overflow-hidden">
+                        <div class="absolute -right-4 -top-4 text-6xl font-extrabold text-slate-200/50 select-none">01</div>
+                        <span class="font-bold text-figc-blue text-base block">Formazione d'Élite</span>
+                        <p class="text-xs text-slate-600 font-light leading-relaxed">Investimento massiccio e strutturale nei settori giovanili e nei centri federali.</p>
+                    </div>
+                    <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-3 relative overflow-hidden">
+                        <div class="absolute -right-4 -top-4 text-6xl font-extrabold text-slate-200/50 select-none">02</div>
+                        <span class="font-bold text-figc-blue text-base block">Esposizione Competitiva</span>
+                        <p class="text-xs text-slate-600 font-light leading-relaxed">Inserimento precoce in prima squadra con conseguente abbattimento dell'età media.</p>
+                    </div>
+                    <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-3 relative overflow-hidden">
+                        <div class="absolute -right-4 -top-4 text-6xl font-extrabold text-slate-200/50 select-none">03</div>
+                        <span class="font-bold text-figc-gold text-base block">Plusvalenza Reale</span>
+                        <p class="text-xs text-slate-600 font-light leading-relaxed">Cessione verso club top-tier internazionali o competitor nazionali, generando risorse per rialimentare il sistema.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Figura / Banner Modello Portoghese -->
+            <div class="overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 flex flex-col items-center shadow-sm">
+                <img src="img/CircoloVirtuoso.png" alt="Il Ciclo Virtuoso del Talento (Modello Portoghese)" class="w-full max-h-[500px] object-contain hover:scale-[1.02] transition duration-500 p-2 cursor-pointer">
+                <div class="w-full bg-white p-4 text-xs text-slate-500 text-center border-t border-slate-100 font-medium">
+                    <span class="text-figc-blue font-bold">Figura 1.</span> Il Ciclo Virtuoso del Talento (Modello Portoghese). <span class="italic text-slate-400">(Immagine generata con AI)</span>
+                </div>
+            </div>
+
+            <!-- 7.3 Pilastri della Stabilità -->
+            <div class="space-y-4">
+                <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-1">Paragrafo 7.3</span>
+                <h3 class="text-xl font-bold text-figc-dark">I Tre Pilastri della Stabilità</h3>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
+                    <div class="bg-slate-50 border border-slate-200 p-5 rounded-2xl space-y-2">
+                        <strong class="text-figc-blue block text-sm font-bold">Necessità Economica</strong>
+                        <p class="text-slate-600 font-light leading-relaxed">La produzione interna deve diventare la via primaria per bilanciare i conti, riducendo drasticamente la dipendenza da capitali esterni o debiti bancari.</p>
+                    </div>
+                    <div class="bg-slate-50 border border-slate-200 p-5 rounded-2xl space-y-2">
+                        <strong class="text-figc-blue block text-sm font-bold">Coraggio Gestionale</strong>
+                        <p class="text-slate-600 font-light leading-relaxed">Accettare il "rischio tecnico" iniziale. Un giovane matura solo tramite il minutaggio in alta pressione, anteponendo lo sviluppo al risultato immediato.</p>
+                    </div>
+                    <div class="bg-slate-50 border border-slate-200 p-5 rounded-2xl space-y-2">
+                        <strong class="text-figc-blue block text-sm font-bold">Identità Trasferibile</strong>
+                        <p class="text-slate-600 font-light leading-relaxed">Standard tecnici europei (autonomia decisionale e adattabilità tattica) per massimizzare il valore e la competitività sul mercato internazionale.</p>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="border-slate-100">
+
+            <!-- 7.4 Il Sistema "Salary Cap Soft": Il Parametro LCPD -->
+            <div class="space-y-6">
+                <div>
+                    <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-1">Paragrafo 7.4</span>
+                    <h3 class="text-xl sm:text-2xl font-bold text-figc-dark mb-2">Il Sistema "Salary Cap Soft": Il Parametro LCPD</h3>
+                    <p class="text-slate-600 font-light text-xs sm:text-sm leading-relaxed">
+                        Ispirandosi alla Liga spagnola, si introduce il <strong class="text-figc-dark">Límite de Coste de Plantilla Deportiva (LCPD)</strong>. Un tetto salariale non fisso, ma dinamico e proporzionale alla salute reale del club.
+                    </p>
+                </div>
+                                   <!-- Obiettivo dichiarato -->
+                <div class="bg-blue-50/60 border-l-4 border-orange-500 p-6 rounded-r-2xl my-6">
+                    <p class="text-figc-dark font-semibold text-sm sm:text-base leading-relaxed">
+                        Ogni società può sostenere costi per la rosa solo in relazione alle proprie risorse effettive
+                    </p>
+                </div>
+            </div>
+
+              <!-- Box Formule LaTeX LCPD Ottimizzata -->
+            <div class="bg-gradient-to-br from-figc-dark via-blue-950 to-blue-900 text-white p-6 sm:p-8 rounded-2xl shadow-lg space-y-6 border border-figc-gold/20">
+                <div class="text-center space-y-1">
+                    <span class="text-[10px] font-bold text-figc-gold tracking-widest uppercase">Modello Economico Dinamico</span>
+                    <h4 class="text-lg font-bold text-white">Meccanismo di Calcolo e Sostenibilità</h4>
+                    <p class="text-xs text-slate-300">Il budget disponibile per la componente sportiva ($B_s$) è determinato dalla capacità di spesa reale, al netto degli impegni finanziari pregressi:</p>
+                </div>
+                
+                <!-- Display Formula Principale 1 con pedici corretti -->
+                <div class="bg-white/10 backdrop-blur-md p-6 rounded-xl border border-white/20 text-center shadow-inner overflow-x-auto">
+                    <div class="text-xl sm:text-2xl font-bold tracking-wider text-figc-gold">
+                        $$B_s = E_t - C_{ns}$$
+                    </div>
+                </div>
+
+                <!-- Spiegazione Voci Formula 1 -->
+                <div class="text-xs text-slate-300 font-light space-y-2 bg-black/20 p-4 rounded-xl border border-white/10">
+                    <p class="font-bold text-white mb-1">Definizione delle variabili:</p>
+                    <p class="flex items-start gap-2"><span class="text-figc-gold font-bold">&bull;</span> <span><strong>$E_t$ (Entrate totali previste):</strong> Diritti TV, Ricavi Commerciali e Matchday.</span></p>
+                    <p class="flex items-start gap-2"><span class="text-figc-gold font-bold">&bull;</span> <span><strong>$C_{ns}$ (Costi operativi non sportivi):</strong> Spese generali di gestione, oneri finanziari e rateizzazione debiti.</span></p>
+                </div>
+
+                <div class="pt-2 text-center space-y-1">
+                    <p class="text-xs text-slate-300">Il valore di $B_s$ deve coprire l'intera Massa Salariale Sportiva ($M_{ss}$), definita come:</p>
+                </div>
+
+                <!-- Display Formula Principale 2 -->
+                <div class="bg-white/10 backdrop-blur-md p-6 rounded-xl border border-white/20 text-center shadow-inner overflow-x-auto">
+                    <div class="text-xl sm:text-2xl font-bold tracking-wider text-figc-gold">
+                        $$M_{ss} = \sum (w + a + s)$$
+                    </div>
+                </div>
+
+                <!-- Spiegazione Voci Formula 2 -->
+                <div class="text-xs text-slate-300 font-light space-y-2 bg-black/20 p-4 rounded-xl border border-white/10">
+                    <p class="font-bold text-white mb-1">Componenti della Massa Salariale:</p>
+                    <p class="flex items-start gap-2"><span class="text-figc-gold font-bold">&bull;</span> <span><strong>$w$:</strong> Ingaggi lordi dei calciatori.</span></p>
+                    <p class="flex items-start gap-2"><span class="text-figc-gold font-bold">&bull;</span> <span><strong>$a$:</strong> Ammortamenti annuali dei diritti alle prestazioni dei calciatori.</span></p>
+                    <p class="flex items-start gap-2"><span class="text-figc-gold font-bold">&bull;</span> <span><strong>$s$:</strong> Costi dello staff tecnico.</span></p>
+                    <p class="pt-2 border-t border-white/10 text-figc-gold font-medium">Vincolo di bilancio: $M_{ss} \le B_s$</p>
+                </div>
+            </div>
+
+            <!-- Flessibilità, Sanzioni e Criticità -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-4 hover:border-figc-blue transition duration-300 shadow-sm">
+                    <h4 class="font-bold text-figc-dark text-sm flex items-center gap-2">
+                        <span class="w-2.5 h-2.5 rounded-full bg-figc-blue"></span> Flessibilità e Sanzioni
+                    </h4>
+                    <p class="text-xs text-slate-600 font-light leading-relaxed">
+                        Il modello è dinamico, viene aggiornato periodicamente in funzione dell’evoluzione economica del club e prevede specifici elementi correttivi:
+                    </p>
+                    <ul class="text-xs text-slate-600 font-light space-y-3">
+                        <li class="flex items-start gap-2.5">
+                            <span class="text-figc-blue font-bold">&bull;</span>
+                            <span><strong>Immissione di risorse:</strong> Possibilità per la proprietà di immettere risorse aggiuntive personali, entro limiti regolamentati.</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="text-figc-blue font-bold">&bull;</span>
+                            <span><strong>Sanzioni e rientro (1:2 o 1:4):</strong> In caso di sforamento, si applicano limitazioni proattive al mercato, obbligando il club a reinvestire solo una frazione del risparmio o della cessione fino al pieno rientro nei parametri.</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-4 hover:border-red-400 transition duration-300 shadow-sm">
+                    <h4 class="font-bold text-figc-dark text-sm flex items-center gap-2">
+                        <span class="w-2.5 h-2.5 rounded-full bg-red-500"></span> Criticità Operative e Antielusione
+                    </h4>
+                    <p class="text-xs text-slate-600 font-light leading-relaxed">
+                        L'esperienza internazionale evidenzia possibili comportamenti opportunistici da parte dei club nella gestione dei bilanci, tra cui:
+                    </p>
+                    <ul class="text-xs text-slate-600 font-light space-y-2">
+                        <li class="flex items-start gap-2"><span class="text-red-500 font-bold">&bull;</span> <span>Utilizzo di operazioni straordinarie fittizie.</span></li>
+                        <li class="flex items-start gap-2"><span class="text-red-500 font-bold">&bull;</span> <span>Cessioni di asset sopravvalutate.</span></li>
+                        <li class="flex items-start gap-2"><span class="text-red-500 font-bold">&bull;</span> <span>Strutturazione complessa e opaca dei contratti.</span></li>
+                    </ul>
+                    <div class="bg-red-50 border border-red-100 p-3 rounded-xl mt-2">
+                        <p class="text-xs font-semibold text-red-900">
+                            Pertanto, è necessario prevedere un sistema di controllo federale rigoroso, indipendente e trasparente.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+    
+
+            <!-- 7.5 Incentivi Fiscali e Premialità -->
+            <div class="space-y-4">
+                <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-1">Paragrafo 7.5</span>
+                <h3 class="text-xl font-bold text-figc-dark">Incentivi Fiscali e Premialità</h3>
+                <p class="text-slate-600 font-light text-xs sm:text-sm leading-relaxed">
+                    Accanto ai vincoli normativi, la riforma introduce leve economiche strategiche per premiare chi investe concretamente sul vivaio locale:
+                </p>
+
+                <!-- Tabella Incentivi -->
+                <div class="overflow-x-auto rounded-2xl border border-slate-200 bg-white">
+                    <table class="w-full text-left border-collapse text-xs">
+                        <thead>
+                            <tr class="bg-slate-50 border-b border-slate-200 text-figc-dark font-bold">
+                                <th class="p-4 uppercase tracking-wider">Strumento</th>
+                                <th class="p-4 uppercase tracking-wider">Descrizione</th>
+                                <th class="p-4 uppercase tracking-wider">Obiettivo Strategico</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-100 text-slate-600 font-light">
+                            <tr class="hover:bg-slate-50/50">
+                                <td class="p-4 font-bold text-figc-blue">Tax Credit Giovani</td>
+                                <td class="p-4">Agevolazioni fiscali mirate sugli ingaggi di giocatori formati nel club (Homegrown).</td>
+                                <td class="p-4">Ridurre sensibilmente il costo del lavoro per i giovani talenti.</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50/50">
+                                <td class="p-4 font-bold text-figc-blue">Minutaggio Premiante</td>
+                                <td class="p-4">Ripartizione di una quota extra dei diritti TV basata esclusivamente sull'impiego effettivo di Under-23 italiani (e in quota minore Under-26).</td>
+                                <td class="p-4">Rendere il "coraggio tecnico" economicamente altamente profittevole.</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50/50">
+                                <td class="p-4 font-bold text-figc-blue">Sgravi Contributivi</td>
+                                <td class="p-4">Riduzione mirata del carico contributivo per i primi contratti da professionista firmati dai prodotti del vivaio.</td>
+                                <td class="p-4">Incentivare senza frizioni il passaggio cruciale dal settore giovanile alla prima squadra.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Figura / Banner Modello Portoghese -->
+            <div class="overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 flex flex-col items-center shadow-sm">
+                <img src="img/LeveIncentivi.png" alt="Leve di Prremialità e Incentivi Fiscali." class="w-full max-h-[500px] object-contain hover:scale-[1.02] transition duration-500 p-2 cursor-pointer">
+                <div class="w-full bg-white p-4 text-xs text-slate-500 text-center border-t border-slate-100 font-medium">
+                    <span class="text-figc-blue font-bold">Figura 2.</span> Leve di Prremialità e Incentivi Fiscali. <span class="italic text-slate-400">(Immagine generata con AI)</span>
+                </div>
+            </div>
+
+            <!-- 7.6 Il Modello di Licenza "Bundesliga" -->
+            <div class="space-y-4">
+                <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-1">Paragrafo 7.6</span>
+                <h3 class="text-xl font-bold text-figc-dark">Il Modello di Licenza "Bundesliga"</h3>
+                <p class="text-slate-600 font-light text-xs sm:text-sm leading-relaxed bg-slate-50 border border-slate-200 p-6 rounded-2xl">
+                    L'integrazione finale prevede un controllo rigoroso <strong>ex-ante</strong>. La licenza per l'iscrizione al campionato non è subordinata solo a parametri finanziari passivi, ma legata a una correlazione rigida tra investimenti infrastrutturali e spesa per la rosa. I club che investono nel proprio centro sportivo e nel vivaio ricevono <strong class="text-figc-dark">"crediti di spesa"</strong> aggiuntivi nel calcolo del proprio budget sportivo.
+                </p>
+            </div>
+
+            <!-- 7.7 Risultato Atteso: Dal "Costo" al "Valore" -->
+            <div class="space-y-6">
+                <div>
+                    <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-1">Paragrafo 7.7</span>
+                    <h3 class="text-xl sm:text-2xl font-bold text-figc-dark mb-2">Risultato Atteso: Dal "Costo" al "Valore"</h3>
+                    <p class="text-slate-600 font-light text-xs sm:text-sm leading-relaxed">
+                        La transizione sposta radicalmente il focus della gestione sportiva e finanziaria dei club:
+                    </p>
+                </div>
+<!-- Sezione Vantaggi e Sintesi Conclusiva -->
+            <div class="space-y-6">
+                <!-- Griglia dei Benefici Strutturali -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
+                    <div class="bg-slate-50 border border-slate-200 p-5 rounded-2xl space-y-2 hover:border-figc-blue transition duration-300 shadow-sm">
+                        <strong class="text-figc-dark block text-sm font-bold">Riduzione Varianza</strong>
+                        <p class="text-slate-600 font-light leading-relaxed">Meno rischio di default finanziario, fallimenti improvvisi o crisi sistemiche dovute a debiti insostenibili.</p>
+                    </div>
+                    <div class="bg-slate-50 border border-slate-200 p-5 rounded-2xl space-y-2 hover:border-figc-blue transition duration-300 shadow-sm">
+                        <strong class="text-figc-dark block text-sm font-bold">Patrimonializzazione</strong>
+                        <p class="text-slate-600 font-light leading-relaxed">I giocatori di proprietà del vivaio diventano asset patrimoniali di valore crescente a bilancio, non semplici costi fissi.</p>
+                    </div>
+                    <div class="bg-slate-50 border border-slate-200 p-5 rounded-2xl space-y-2 hover:border-figc-blue transition duration-300 shadow-sm">
+                        <strong class="text-figc-dark block text-sm font-bold">Efficienza Competitiva</strong>
+                        <p class="text-slate-600 font-light leading-relaxed">Una rosa giovane e sostenibile garantisce una longevità e una tenuta atletica superiore rispetto a organici costosi e logori.</p>
+                    </div>
+                </div>
+
+                <!-- Box Impatti del Modello Proposto -->
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-3">
+                    <h4 class="font-bold text-figc-dark text-sm flex items-center gap-2">
+                        <span class="w-2.5 h-2.5 rounded-full bg-figc-gold"></span> Obiettivi Strategici del Modello
+                    </h4>
+                    <p class="text-xs text-slate-600 font-light leading-relaxed">
+                        L'adozione organica del sistema proposto consente di perseguire tre direttrici fondamentali:
+                    </p>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-3 pt-1">
+                        <div class="bg-white p-3.5 rounded-xl border border-slate-200 text-xs text-slate-700 shadow-sm">
+                            <span class="font-bold text-figc-blue block mb-1">&bull; Riduzione</span>
+                            <span>della dipendenza da capitali esterni e coperture straordinarie della proprietà.</span>
+                        </div>
+                        <div class="bg-white p-3.5 rounded-xl border border-slate-200 text-xs text-slate-700 shadow-sm">
+                            <span class="font-bold text-figc-blue block mb-1">&bull; Aumento</span>
+                            <span>della produzione interna di talento attraverso lo scouting e i centri federali.</span>
+                        </div>
+                        <div class="bg-white p-3.5 rounded-xl border border-slate-200 text-xs text-slate-700 shadow-sm">
+                            <span class="font-bold text-figc-blue block mb-1">&bull; Miglioramento</span>
+                            <span>della competitività sportiva ed economica nel medio-lungo periodo.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sintesi Funzionale / Conclusione -->
+                <div class="bg-gradient-to-r from-blue-50 to-indigo-50/40 border-l-4 border-figc-gold p-6 rounded-r-2xl shadow-sm space-y-4">
+                    <p class="text-xs font-bold text-figc-gold uppercase tracking-wider">Il Nuovo Paradigma Economico</p>
+                    <p class="text-figc-dark font-semibold text-sm sm:text-base leading-relaxed">
+                        «Quando far giocare un diciannovenne diventa più conveniente che comprare un giocatore a fine carriera a prezzi spropositati, il coraggio tecnico non è più un atto di fede dell'allenatore, ma una scelta logica del direttore finanziario.»
+                    </p>
+                </div>
+
+                <!-- Dettagli e Correlazioni Finali -->
+                <div class="text-xs text-slate-600 font-light pt-2 flex flex-wrap gap-4 justify-center border-t border-slate-200">
+                    <span>&bull; Contenimento dei costi &rarr; Maggiore utilizzo dei giovani</span>
+                    <span>&bull; Investimento nei vivai &rarr; Riduzione spesa sul mercato</span>
+                    <span>&bull; Valorizzazione atleti &rarr; Generazione di ricavi strutturali</span>
+                </div>
+            </div>
+
+             <!-- Obiettivo dichiarato -->
+                <div class="bg-blue-50/60 border-l-4 border-orange-500 p-6 rounded-r-2xl my-6">
+                    <p class="text-figc-dark font-semibold text-sm sm:text-base leading-relaxed">
+                       Un sistema finanziariamente equilibrato è la condizione necessaria per costruire un ecosistema calcistico competitivo e duraturo.
+                    </p>
+                </div>
+
+            <!-- Figura / Banner Modello Portoghese -->
+            <div class="overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 flex flex-col items-center shadow-sm">
+                <img src="img/CostoValore.png" alt="Il Nuovo Paradigma: Dal "Costo" Al "Valore" " class="w-full max-h-[500px] object-contain hover:scale-[1.02] transition duration-500 p-2 cursor-pointer">
+                <div class="w-full bg-white p-4 text-xs text-slate-500 text-center border-t border-slate-100 font-medium">
+                    <span class="text-figc-blue font-bold">Figura 3.</span> Il Nuovo Paradigma: Dal "Costo" Al "Valore".<span class="italic text-slate-400">(Immagine generata con AI)</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Navigazione tra le pagine -->
+        <div class="mt-12 flex justify-between items-center">
+            <a href="rete-centri-federali.html" class="text-sm font-semibold text-figc-blue hover:underline">
+                &larr; 6. Rete dei Centri Federali 
+            </a>
+            <a href="diritti-televisivi.html" class="bg-figc-blue hover:bg-blue-800 text-white px-6 py-3 rounded-xl text-sm font-semibold transition shadow-md border-b-2 border-figc-gold">
+                8. Diritti Audiovisivi &rarr;
+            </a>
+        </div>
+
+    </main>
+
+    <!-- FOOTER DINAMICO -->
+    <div id="site-footer"></div>
+
+    <!-- Script di caricamento componenti -->
+    <script>
+        const cacheBuster = '?v=' + new Date().getTime();
+        fetch('header.html' + cacheBuster)
+            .then(response => response.text())
+            .then(data => { document.getElementById('site-header').innerHTML = data; });
+
+        fetch('footer.html' + cacheBuster)
+            .then(response => response.text())
+            .then(data => { document.getElementById('site-footer').innerHTML = data; });
+    </script>
+
+</body>
+</html>

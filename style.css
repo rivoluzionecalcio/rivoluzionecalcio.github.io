@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Configurazione dei colori personalizzati FIGC */
+@layer base {
+    :root {
+        --figc-blue: #003399;
+        --figc-dark: #0B1D3A;
+        --figc-light: #F4F7FB;
+        --figc-accent: #0066CC;
+        --figc-gold: #C5A059;
+        --figc-gold-light: #E6D5B8;
+    }
+}
+
+/* Classi di utilità globali o personalizzate se necessarie */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--figc-light);
+    color: #1e293b;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Stili per la visualizzazione a schermo intero delle immagini */
+.image-lightbox-modal {
+    display: none;
+    position: fixed;
+    z-index: 99999;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(11, 29, 58, 0.95);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    cursor: zoom-out;
+}
+
+.image-lightbox-modal img {
+    max-width: 95%;
+    max-height: 90vh;
+    object-fit: contain;
+    border-radius: 12px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    animation: zoomIn 0.3s ease-out;
+}
+
+@keyframes zoomIn {
+    from { transform: scale(0.95); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+/* Rende il cursore dell'immagine un'icona di zoom */
+main img {
+    cursor: zoom-in;
+}

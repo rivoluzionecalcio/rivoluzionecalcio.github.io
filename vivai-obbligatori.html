@@ -1,0 +1,441 @@
+﻿<!DOCTYPE html>
+<html lang="it" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vivai Obbligatori, Licenze e Performance | Riforma FIGC 2026</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- File CSS esterno unificato -->
+    <link rel="stylesheet" href="style.css">
+<script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        figc: {
+                            blue: '#003399',
+                            dark: '#0B1D3A',
+                            light: '#F4F7FB',
+                            accent: '#0066CC',
+                            gold: '#C5A059',
+                            goldLight: '#E6D5B8'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <script>
+    document.addEventListener("DOMContentLoaded", function() {
+        // Crea il modale HTML per il lightbox se non esiste già
+        const modal = document.createElement('div');
+        modal.className = 'image-lightbox-modal';
+        const modalImg = document.createElement('img');
+        modal.appendChild(modalImg);
+        document.body.appendChild(modal);
+
+        // Seleziona tutte le immagini dentro il tag <main>
+        const images = document.querySelectorAll('main img');
+
+        images.forEach(img => {
+            img.addEventListener('click', function() {
+                modal.style.display = 'flex';
+                modalImg.src = this.src;
+                document.body.style.overflow = 'hidden'; // Blocca lo scroll della pagina sotto
+            });
+        });
+
+        // Chiude il modale al click ovunque sullo sfondo scuro o sull'immagine
+        modal.addEventListener('click', function() {
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto'; // Ripristina lo scroll
+        });
+    });
+    </script>
+</head>
+<body class="bg-figc-light text-slate-800 font-sans antialiased">
+
+    <!-- HEADER DINAMICO -->
+    <div id="site-header"></div>
+
+    <!-- Hero della Pagina -->
+    <section class="bg-gradient-to-r from-figc-dark via-figc-blue to-blue-900 text-white py-16 border-b-4 border-figc-gold">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="text-xs font-bold uppercase tracking-widest text-figc-gold mb-3 block">Capitolo 4 &bull; Infrastruttura Istituzionale e Performance</span>
+            <h1 class="text-3xl sm:text-5xl font-800 tracking-tight mb-4">Vivai Obbligatori, Licenze e Scienza dei Dati</h1>
+            <p class="text-slate-200 text-base sm:text-lg font-light max-w-2xl mx-auto">
+                Il sistema delle licenze nazionali, la rete delle scuole calcio territoriali e l'innovazione tecnologica del Dipartimento Performance.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contenuto Principale -->
+    <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-16">
+        
+        <!-- 4.1 & 4.2 Introduzione e Obbligatorietà -->
+        <section class="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-slate-200 space-y-8">
+            <div>
+                <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-2">Paragrafo 4.1 & 4.2</span>
+                <h2 class="text-2xl sm:text-3xl font-800 text-figc-dark mb-4">Fondamenti e Obbligatorietà del Vivaio</h2>
+                <p class="text-slate-600 leading-relaxed font-light text-base sm:text-lg mb-6">
+                    Il settore giovanile rappresenta l'asset strategico primario per la competitività del calcio italiano. La qualità del vivaio determina direttamente la capacità di un paese di produrre talento in modo continuo, sostenibile e competitivo. Ispirandosi al modello della <strong>DFB (Deutscher Fußball-Bund)</strong>, la riforma stabilisce che il successo formativo non sia un evento isolato, ma il risultato di un'integrazione sistemica regolata e standardizzata.
+                </p>
+                <div class="bg-blue-50/60 border-l-4 border-orange-500 p-6 rounded-r-2xl">
+                    <h3 class="text-figc-dark font-bold text-sm uppercase tracking-wider mb-2">Il Principio Vincolante</h3>
+                    <p class="text-slate-700 font-semibold text-sm sm:text-base leading-relaxed">
+                        L'accesso alle competizioni professionistiche deve essere subordinato al possesso di un settore giovanile certificato, conforme a standard progressivi in funzione della categoria, sotto il coordinamento diretto della FIGC.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4.3 Obbligatorietà e Gradualità delle Licenze -->
+        <section class="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-slate-200 space-y-8">
+            <div>
+                <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-2">Paragrafo 4.3</span>
+                <h2 class="text-2xl sm:text-3xl font-800 text-figc-dark mb-4">La Piramide dei Campionati: Licenze di Qualità</h2>
+                <p class="text-slate-600 font-light mb-6">
+                    L'accesso ai campionati professionistici è subordinato all'ottenimento della <strong>Licenza Nazionale di Qualità Giovanile</strong>, rilasciata dalla FIGC sulla base di requisiti tecnici e strutturali progressivi:
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 gap-6">
+                <!-- Serie C -->
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+                    <div class="flex items-center space-x-4">
+                        <div class="w-12 h-12 rounded-xl bg-figc-dark text-figc-gold flex items-center justify-center font-bold text-lg shrink-0 border border-figc-gold/30">C</div>
+                        <div>
+                            <h3 class="font-bold text-lg text-figc-dark">Serie C (Standard Base)</h3>
+                            <p class="text-xs text-slate-500">Focus sulla copertura territoriale e requisiti minimi di qualificazione dello staff e delle infrastrutture.</p>
+                        </div>
+                    </div>
+                    <span class="bg-slate-200 text-slate-700 text-xs px-3 py-1.5 rounded-lg font-semibold uppercase tracking-wider">Livello Base</span>
+                </div>
+
+                <!-- Serie B -->
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+                    <div class="flex items-center space-x-4">
+                        <div class="w-12 h-12 rounded-xl bg-figc-blue text-white flex items-center justify-center font-bold text-lg shrink-0 border border-figc-gold">B</div>
+                        <div>
+                            <h3 class="font-bold text-lg text-figc-dark">Serie B (Standard Intermedio)</h3>
+                            <p class="text-xs text-slate-500">Integrazione obbligatoria di dipartimenti di analisi e supporto pedagogico strutturato, maggior qualificazione.</p>
+                        </div>
+                    </div>
+                    <span class="bg-blue-100 text-figc-blue text-xs px-3 py-1.5 rounded-lg font-semibold uppercase tracking-wider">Livello Intermedio</span>
+                </div>
+
+                <!-- Serie A -->
+                <div class="bg-gradient-to-r from-figc-dark to-blue-900 text-white p-6 rounded-2xl flex flex-col md:flex-row items-start md:items-center justify-between gap-4 shadow-md border border-figc-gold/30">
+                    <div class="flex items-center space-x-4">
+                        <div class="w-12 h-12 rounded-xl bg-figc-gold text-figc-dark flex items-center justify-center font-bold text-lg shrink-0">A</div>
+                        <div>
+                            <h3 class="font-bold text-lg text-white">Serie A (Standard di Eccellenza)</h3>
+                            <p class="text-xs text-slate-300">Allineamento ai benchmark europei, con infrastrutture d'avanguardia e dipartimenti di ricerca e sviluppo.</p>
+                        </div>
+                    </div>
+                    <span class="bg-figc-gold/20 text-figc-gold text-xs px-3 py-1.5 rounded-lg font-semibold uppercase tracking-wider border border-figc-gold/40">Eccellenza</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Figura 1 -->
+        <div class="my-6 overflow-hidden rounded-2xl border border-slate-200 shadow-sm bg-slate-100 flex flex-col items-center">
+                <img src="img/PiramideCampionati.png" alt="Il Sistema delle Licenze Nazionali di Qualità (La Piramide dei Campionati)" class="w-full max-h-[500px] object-contain hover:scale-105 transition duration-500">
+                    <div class="w-full bg-slate-50 p-3 text-xs text-slate-500 text-center border-t border-slate-100 italic">
+                        <span class="text-figc-blue font-bold">Figura 1.</span> Il Sistema delle Licenze Nazionali di Qualità. (Immagine generata con AI)
+                    </div>
+        </div>
+
+        <!-- 4.4 Standard Qualitativi Obbligatori (I 4 Pilastri) -->
+        <section class="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-slate-200 space-y-8">
+            <div>
+                <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-2">Paragrafo 4.4</span>
+                <h2 class="text-2xl sm:text-3xl font-800 text-figc-dark mb-4">I 4 Pilastri del Vivaio: Standard Qualitativi</h2>
+                <p class="text-slate-600 font-light mb-6">
+                    A differenza di un approccio meramente formale, il sistema deve basarsi su criteri oggettivi, misurabili e verificabili verificati tramite audit periodici.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-3">
+                    <div class="w-8 h-8 rounded-lg bg-figc-blue text-white flex items-center justify-center font-bold text-sm">1</div>
+                    <h3 class="font-bold text-base text-figc-dark">Struttura Tecnica</h3>
+                    <ul class="space-y-1 text-xs text-slate-600 font-light">
+                        <li>&bull; Numero minimo di allenatori qualificati per fascia di età</li>
+                        <li>&bull; Presenza obbligatoria di tecnici con licenze UEFA</li>
+                        <li>&bull; Rapporto allenatore/giocatori definito</li>
+                    </ul>
+                </div>
+
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-3">
+                    <div class="w-8 h-8 rounded-lg bg-figc-blue text-white flex items-center justify-center font-bold text-sm">2</div>
+                    <h3 class="font-bold text-base text-figc-dark">Programmazione Metodologica</h3>
+                    <ul class="space-y-1 text-xs text-slate-600 font-light">
+                        <li>&bull; Adozione di programmi di allenamento standardizzati a livello nazionale</li>
+                        <li>&bull; Pianificazione annuale e pluriennale dello sviluppo del giocatore</li>
+                        <li>&bull; Integrazione tra area tecnica, tattica e cognitiva</li>
+                    </ul>
+                </div>
+
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-3">
+                    <div class="w-8 h-8 rounded-lg bg-figc-blue text-white flex items-center justify-center font-bold text-sm">3</div>
+                    <h3 class="font-bold text-base text-figc-dark">Infrastrutture</h3>
+                    <ul class="space-y-1 text-xs text-slate-600 font-light">
+                        <li>&bull; Campi di allenamento adeguati (dimensioni, qualità del terreno)</li>
+                        <li>&bull; Spazi per preparazione atletica e recupero</li>
+                        <li>&bull; Dotazioni tecnologiche di base</li>
+                    </ul>
+                </div>
+
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-3">
+                    <div class="w-8 h-8 rounded-lg bg-figc-blue text-white flex items-center justify-center font-bold text-sm">4</div>
+                    <h3 class="font-bold text-base text-figc-dark">Supporto Multidisciplinare</h3>
+                    <ul class="space-y-1 text-xs text-slate-600 font-light">
+                        <li>&bull; Assistenza scolastica strutturata</li>
+                        <li>&bull; Supporto psicologico</li>
+                        <li>&bull; Educazione alimentare e sanitaria</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+                <!-- Figura 2 -->
+        <div class="my-6 overflow-hidden rounded-2xl border border-slate-200 shadow-sm bg-slate-100 flex flex-col items-center">
+                <img src="img/StandardQualitativiObbligatori.png" alt="Standard Qualitativi Obbligatori (I 4 Pilastri del Vivaio)" class="w-full max-h-[500px] object-contain hover:scale-105 transition duration-500">
+                    <div class="w-full bg-slate-50 p-3 text-xs text-slate-500 text-center border-t border-slate-100 italic">
+                        <span class="text-figc-blue font-bold">Figura 2.</span> Standard Qualitativi Obbligatori. (Immagine generata con AI)
+                    </div>
+        </div>
+
+        <!-- 4.5 Sistema di controllo e certificazione -->
+        <section class="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-slate-200 space-y-6">
+            <div>
+                <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-2">Paragrafo 4.5</span>
+                <h2 class="text-2xl sm:text-3xl font-800 text-figc-dark mb-4">Controllo e Certificazione</h2>
+                <p class="text-slate-600 font-light mb-6">Il sistema deve prevedere:</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div class="bg-slate-50 border border-slate-200 p-5 rounded-2xl text-center">
+                    <span class="text-figc-blue font-bold text-sm block mb-1">Audit Periodici</span>
+                    <p class="text-xs text-slate-500 font-light">Audit periodici obbligatori.</p>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 p-5 rounded-2xl text-center">
+                    <span class="text-figc-blue font-bold text-sm block mb-1">Verifica Standard</span>
+                    <p class="text-xs text-slate-500 font-light">Verifica continua degli standard.</p>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 p-5 rounded-2xl text-center">
+                    <span class="text-figc-blue font-bold text-sm block mb-1">Certificazione</span>
+                    <p class="text-xs text-slate-500 font-light">Certificazione annuale del vivaio.</p>
+                </div>
+            </div>
+            <div class="bg-rose-50 border-l-4 border-rose-500 p-6 rounded-r-2xl mt-4">
+                <p class="text-rose-900 font-semibold text-xs sm:text-sm leading-relaxed">
+                    ⚠️ <strong>Nota di conformità:</strong> Il mancato rispetto dei requisiti deve comportare conseguenze dirette sul piano sportivo e amministrativo, fino alla revoca della licenza per la partecipazione ai campionati professionistici.
+                </p>
+            </div>
+        </section>
+
+        <!-- 4.5.1 Ecosistema Territoriale: La Rete delle Scuole Calcio -->
+        <section class="bg-gradient-to-br from-figc-dark to-blue-900 text-white rounded-3xl p-8 sm:p-12 shadow-md space-y-8">
+            <div>
+                <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-2">Paragrafo 4.5.1</span>
+                <h2 class="text-2xl sm:text-3xl font-800 mb-4">Ecosistema Territoriale: La Rete delle Scuole Calcio</h2>
+                <p class="text-slate-200 font-light mb-6">
+                    Per eliminare la frammentazione, la riforma impone un modello di <strong>Affiliazione Obbligatoria su Base Geografica</strong>:
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white/10 backdrop-blur p-6 rounded-2xl border border-white/10">
+                    <h3 class="font-bold text-base text-figc-gold mb-2">Integrazione Verticale</h3>
+                    <p class="text-xs text-slate-300 font-light leading-relaxed">Ogni scuola calcio locale deve essere formalmente collegata a un vivaio professionistico limitrofo.</p>
+                </div>
+                <div class="bg-white/10 backdrop-blur p-6 rounded-2xl border border-white/10">
+                    <h3 class="font-bold text-base text-figc-gold mb-2">Tracciabilità del Talento</h3>
+                    <p class="text-xs text-slate-300 font-light leading-relaxed">Creazione di una filiera che parta dal gioco ludico-motorio (Base) fino al perfezionamento d'élite (Centri Federali).</p>
+                </div>
+                <div class="bg-white/10 backdrop-blur p-6 rounded-2xl border border-white/10">
+                    <h3 class="font-bold text-base text-figc-gold mb-2">Monitoraggio Sistematico</h3>
+                    <p class="text-xs text-slate-300 font-light leading-relaxed">I vivai hanno l'obbligo di fornire supporto metodologico alle affiliate, trasformandole in veri e propri "osservatori avanzati" sul territorio.</p>
+                </div>
+            </div>
+
+            <div class="border-t border-white/20 pt-8 mt-8 space-y-6 text-sm">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <h4 class="font-bold text-figc-gold mb-2">Principio organizzativo</h4>
+                        <p class="text-xs text-slate-300 mb-2">Ogni scuola calcio deve essere formalmente affiliata a un vivaio di riferimento a livello territoriale. Tale affiliazione deve essere:</p>
+                        <ul class="text-xs text-slate-300 space-y-1 font-light">
+                            <li>&bull; obbligatoria per il riconoscimento federale, con possibilità di cambio a inizio anno</li>
+                            <li>&bull; regolamentata e certificata</li>
+                            <li>&bull; strutturata su base geografica</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-figc-gold mb-2">Funzione dell’affiliazione</h4>
+                        <ul class="text-xs text-slate-300 space-y-1 font-light">
+                            <li>&bull; Creare continuità metodologica</li>
+                            <li>&bull; Garantire standard qualitativi</li>
+                            <li>&bull; Facilitare l’identificazione del talento</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-white/5 p-6 rounded-2xl border border-white/10 space-y-4">
+                    <h4 class="font-bold text-figc-gold">Processo di identificazione del talento</h4>
+                    <p class="text-xs text-slate-300">I vivai affiliati devono svolgere attività di osservazione sistematica (monitoraggio allenamenti, tornei locali, valutazioni strutturate). I giovani più promettenti vengono segnalati, valutati ed eventualmente integrati nel vivaio con un passaggio progressivo ed oggettivo per evitare selezioni premature e dispersione.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <h4 class="font-bold text-figc-gold mb-2">Tutela del contesto educativo</h4>
+                        <p class="text-xs text-slate-300 font-light">Preservare il ruolo sociale delle scuole calcio: il passaggio ai vivai non deve essere obbligatorio, il bambino deve poter continuare a giocare nel proprio contesto ed evitare pressioni competitive precoci.</p>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-figc-gold mb-2">Ruolo della FIGC</h4>
+                        <p class="text-xs text-slate-300 font-light">La federazione deve definire i criteri di affiliazione, monitorare il funzionamento della rete e garantire equità territoriale.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+                <div class="my-6 overflow-hidden rounded-2xl border border-slate-200 shadow-sm bg-slate-100 flex flex-col items-center">
+                <img src="img/ReteScuoleCalcio.png" alt="L'Ecosistema Territoriale (La Rete delle Scuole Calcio)" class="w-full max-h-[500px] object-contain hover:scale-105 transition duration-500">
+                    <div class="w-full bg-slate-50 p-3 text-xs text-slate-500 text-center border-t border-slate-100 italic">
+                        <span class="text-figc-blue font-bold">Figura 3.</span> L'Ecosistema Territoriale (La Rete delle Scuole Calcio). (Immagine generata con AI)
+                    </div>
+            </div>
+
+        <!-- 4.6 Dipartimento Performance: Scienza, Dati e Prevenzione -->
+        <section class="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-slate-200 space-y-8">
+            <div>
+                <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-2">Paragrafo 4.6 & 4.6.1 & 4.6.2</span>
+                <h2 class="text-2xl sm:text-3xl font-800 text-figc-dark mb-4">Dipartimento Performance: Scienza, Dati e Prevenzione</h2>
+                <p class="text-slate-600 font-light mb-6">
+                    Per i vivai di squadre professionistiche le metodologie di allenamento si fanno ulteriormente più affinate con l'introduzione della <strong>prevenzione agli infortuni</strong> e l’<strong>integrazione di scienza e dati</strong> per l'allenamento basato sull'evidenza.
+                </p>
+            </div>
+
+            <!-- Componenti operative griglia -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="bg-slate-50 border border-slate-200 p-5 rounded-2xl space-y-2">
+                    <span class="font-bold text-figc-blue text-sm block">Monitoraggio Carichi</span>
+                    <ul class="text-xs text-slate-600 font-light space-y-1">
+                        <li>&bull; GPS</li>
+                        <li>&bull; Accelerazioni</li>
+                        <li>&bull; Intensità</li>
+                    </ul>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 p-5 rounded-2xl space-y-2">
+                    <span class="font-bold text-figc-blue text-sm block">Screening Individuale</span>
+                    <ul class="text-xs text-slate-600 font-light space-y-1">
+                        <li>&bull; Mobilità</li>
+                        <li>&bull; Asimmetrie</li>
+                        <li>&bull; Forza</li>
+                    </ul>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 p-5 rounded-2xl space-y-2">
+                    <span class="font-bold text-figc-blue text-sm block">Allenamento Preventivo</span>
+                    <ul class="text-xs text-slate-600 font-light space-y-1">
+                        <li>&bull; Core stability</li>
+                        <li>&bull; Equilibrio</li>
+                        <li>&bull; Rinforzo muscolare</li>
+                    </ul>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 p-5 rounded-2xl space-y-2">
+                    <span class="font-bold text-figc-blue text-sm block">Recupero</span>
+                    <ul class="text-xs text-slate-600 font-light space-y-1">
+                        <li>&bull; Gestione fatica</li>
+                        <li>&bull; Qualità del sonno</li>
+                        <li>&bull; Recupero attivo</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Riferimento metodologico FIFA 11+ -->
+            <div class="bg-blue-50/60 border-l-4 border-orange-500 p-6 rounded-r-2xl flex items-center justify-between">
+                <div>
+                    <h3 class="text-figc-dark font-bold text-sm uppercase tracking-wider mb-1">Protocollo di Riferimento</h3>
+                    <p class="text-slate-700 text-xs sm:text-sm font-light">La prevenzione è parte integrante dell'allenamento. Riferimento metodologico ufficiale: <strong>FIFA 11+</strong>.</p>
+                </div>
+            </div>
+        </section>
+
+            <div class="my-6 overflow-hidden rounded-2xl border border-slate-200 shadow-sm bg-slate-100 flex flex-col items-center">
+                <img src="img/DipartimentoPerformance.png" alt="Dipartimento Performance (Scienza e Prevenzione Infortuni)" class="w-full max-h-[500px] object-contain hover:scale-105 transition duration-500">
+                    <div class="w-full bg-slate-50 p-3 text-xs text-slate-500 text-center border-t border-slate-100 italic">
+                        <span class="text-figc-blue font-bold">Figura 4.</span> Dipartimento Performance (Scienza e Prevenzione Infortuni). (Immagine generata con AI)
+                    </div>
+            </div>
+
+        <!-- 4.6.3 L’Atleta Digitale -->
+        <section class="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-slate-200 space-y-8">
+            <div>
+                <span class="text-xs font-bold text-figc-gold tracking-widest uppercase block mb-2">Paragrafo 4.6.3</span>
+                <h2 class="text-2xl sm:text-3xl font-800 text-figc-dark mb-4">L'Atleta Digitale: Profilo Digitale Unificato</h2>
+                <p class="text-slate-600 font-light mb-6">
+                    Ogni calciatore inserito nel sistema nazionale dispone di un <strong>Profilo Digitale Unificato</strong>, un database crittografato che rispetta i canoni di sicurezza informatica e raccoglie lo storico antropometrico, prestazionale e i Piani di Sviluppo Individuale (P.D.I.).
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-3">
+                    <h3 class="font-bold text-base text-figc-dark">Dati Raccolti</h3>
+                    <ul class="space-y-1 text-xs text-slate-600 font-light">
+                        <li>&bull; Dati fisici strutturati</li>
+                        <li>&bull; Dati tecnici di base e avanzati</li>
+                        <li>&bull; Storico performance di gara e allenamento</li>
+                    </ul>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 p-6 rounded-2xl space-y-3">
+                    <h3 class="font-bold text-base text-figc-dark">Sviluppo Personalizzato</h3>
+                    <ul class="space-y-1 text-xs text-slate-600 font-light">
+                        <li>&bull; Obiettivi settimanali mirati</li>
+                        <li>&bull; Sviluppo personalizzato basato sull'evidenza</li>
+                        <li>&bull; Monitoraggio continuo in tempo reale</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+                    <div class="my-6 overflow-hidden rounded-2xl border border-slate-200 shadow-sm bg-slate-100 flex flex-col items-center">
+                <img src="img/DipartimentoPerformance.png" alt="L'Atleta Digitale (Il Profilo Digitale Unificato)." class="w-full max-h-[500px] object-contain hover:scale-105 transition duration-500">
+                    <div class="w-full bg-slate-50 p-3 text-xs text-slate-500 text-center border-t border-slate-100 italic">
+                        <span class="text-figc-blue font-bold">Figura 5.</span> L'Atleta Digitale (Il Profilo Digitale Unificato). (Immagine generata con AI)
+                    </div>
+            </div>
+
+        <!-- Navigazione tra le pagine -->
+        <div class="mt-12 flex justify-between items-center">
+            <a href="riforma-modello-allenamento.html" class="text-sm font-semibold text-figc-blue hover:underline">
+                &larr; 3. Riforma del Modello di Allenamento 
+            </a>
+            <a href="evoluzione-culturale.html" class="bg-figc-blue hover:bg-blue-800 text-white px-6 py-3 rounded-xl text-sm font-semibold transition shadow-md border-b-2 border-figc-gold">
+                5. Formazione e Filosofia di Gioco &rarr;
+            </a>
+        </div>
+
+    </main>
+
+    <!-- FOOTER DINAMICO -->
+    <div id="site-footer"></div>
+
+    <script>
+        const cacheBuster = '?v=' + new Date().getTime();
+        fetch('header.html' + cacheBuster)
+            .then(response => response.text())
+            .then(data => { document.getElementById('site-header').innerHTML = data; });
+
+        fetch('footer.html' + cacheBuster)
+            .then(response => response.text())
+            .then(data => { document.getElementById('site-footer').innerHTML = data; });
+    </script>
+
+</body>
+</html>

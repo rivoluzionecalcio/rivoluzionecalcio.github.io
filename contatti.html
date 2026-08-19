@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="it" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contatti | Riforma FIGC 2026</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- File CSS esterno unificato -->
+    <link rel="stylesheet" href="style.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        figc: {
+                            blue: '#003399',
+                            dark: '#0B1D3A',
+                            light: '#F4F7FB',
+                            accent: '#0066CC',
+                            gold: '#C5A059',
+                            goldLight: '#E6D5B8'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-figc-light text-slate-800 font-sans antialiased">
+
+    <!-- HEADER DINAMICO -->
+    <div id="site-header"></div>
+
+    <!-- Hero della Pagina -->
+    <section class="bg-gradient-to-r from-figc-dark via-figc-blue to-blue-900 text-white py-16 border-b-4 border-figc-gold">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="text-xs font-bold uppercase tracking-widest text-figc-gold mb-3 block">Supporto & Relazioni Esterne</span>
+            <h1 class="text-3xl sm:text-5xl font-800 tracking-tight mb-4">Contatta la Segreteria</h1>
+            <p class="text-slate-200 text-base sm:text-lg font-light max-w-2xl mx-auto">
+                Per informazioni sulla Riforma Strutturale, richieste di approfondimento o supporto istituzionale, compila il modulo sottostante.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contenuto Principale: Modulo e Riferimenti protetti -->
+    <main class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        
+        <div class="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-slate-200">
+            <h2 class="text-2xl font-800 text-figc-dark mb-2">Invia un Messaggio</h2>
+            <p class="text-slate-600 text-sm mb-8 font-light">Compila i campi sottostanti per inoltrare la tua richiesta in modo sicuro al dipartimento competente.</p>
+            
+            <!-- Box per i messaggi di Feedback (inizialmente nascosto) -->
+            <div id="form-message" class="hidden mb-6 p-4 rounded-xl text-sm font-semibold"></div>
+
+            <!-- Form strutturato -->
+            <form id="secure-form" class="space-y-6">
+                
+                <!-- Impostazioni FormSubmit -->
+                <input type="hidden" name="_subject" value="Nuovo messaggio da Riforma FIGC (Contatti)">
+                <input type="hidden" name="_template" value="table">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_honey" value=""> <!-- Campo Honeypot anti-spam -->
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <!-- Nome -->
+                    <div>
+                        <label for="nome" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">Nome *</label>
+                        <input type="text" id="nome" name="nome" required placeholder="Mario" class="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-3 text-sm text-slate-800 focus:outline-none focus:border-figc-blue focus:bg-white transition">
+                    </div>
+                    <!-- Cognome -->
+                    <div>
+                        <label for="cognome" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">Cognome *</label>
+                        <input type="text" id="cognome" name="cognome" required placeholder="Rossi" class="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-3 text-sm text-slate-800 focus:outline-none focus:border-figc-blue focus:bg-white transition">
+                    </div>
+                </div>
+
+                <!-- Indirizzo Mail -->
+                <div>
+                    <label for="email" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">Indirizzo Mail *</label>
+                    <input type="email" id="email" name="email" required placeholder="mario.rossi@esempio.it" class="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-3 text-sm text-slate-800 focus:outline-none focus:border-figc-blue focus:bg-white transition">
+                </div>
+
+                <!-- Oggetto -->
+                <div>
+                    <label for="oggetto" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">Oggetto *</label>
+                    <input type="text" id="oggetto" name="oggetto" required placeholder="Es. Richiesta chiarimenti su KPI e Sostenibilità" class="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-3 text-sm text-slate-800 focus:outline-none focus:border-figc-blue focus:bg-white transition">
+                </div>
+
+                <!-- Testo Messaggio -->
+                <div>
+                    <label for="messaggio" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">Testo Messaggio *</label>
+                    <textarea id="messaggio" name="messaggio" rows="5" required placeholder="Scrivi qui il tuo messaggio..." class="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-3 text-sm text-slate-800 focus:outline-none focus:border-figc-blue focus:bg-white transition"></textarea>
+                </div>
+
+                <!-- Pulsante invio -->
+                <div>
+                    <button type="submit" id="submit-btn" class="w-full bg-figc-blue hover:bg-blue-800 text-white font-bold py-4 rounded-xl transition shadow-md border-b-2 border-figc-gold text-sm tracking-wide">
+                        Invia Messaggio
+                    </button>
+                </div>
+
+            </form>
+        </div>
+
+        <!-- Navigazione rapida inferiore -->
+        <div class="mt-12 flex justify-between items-center">
+            <a href="index.html" class="text-sm font-semibold text-figc-blue hover:underline">
+                &larr; Torna alla Home Page
+            </a>
+            <a href="manifesto.html" class="text-sm font-semibold text-figc-blue hover:underline">
+                Leggi il Manifesto &rarr;
+            </a>
+        </div>
+
+    </main>
+
+    <!-- FOOTER DINAMICO -->
+    <div id="site-footer"></div>
+
+    <script>
+        // 1. Decodifica sicura in Base64 dell'email di destinazione
+        const target = atob('cml2b2x1emlvbmUuY2FsY2lvLml0YWxpYUBwcm90b24ubWU=');
+        const formEndpoint = 'https://formsubmit.co/ajax/' + target; // Usiamo l'endpoint AJAX di FormSubmit
+
+        // 2. Gestione dell'invio asincrono con feedback visivo
+        const form = document.getElementById('secure-form');
+        const formMessage = document.getElementById('form-message');
+        const submitBtn = document.getElementById('submit-btn');
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault(); // Blocca il ricaricamento della pagina
+
+            // Mostra stato di caricamento
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Invio in corso...';
+            formMessage.classList.add('hidden');
+
+            const formData = new FormData(form);
+
+            fetch(formEndpoint, {
+                method: 'POST',
+                body: formData,
+                headers: {
+                    'Accept': 'application/json'
+                }
+            })
+            .then(response => {
+                if (response.ok) {
+                    return response.json();
+                }
+                throw new Error('Errore di rete o del server.');
+            })
+            .then(data => {
+                // Successo
+                formMessage.textContent = 'Messaggio inviato con successo! Ti risponderemo al più presto.';
+                formMessage.className = 'mb-6 p-4 rounded-xl text-sm font-semibold bg-emerald-50 text-emerald-800 border border-emerald-200';
+                formMessage.classList.remove('hidden');
+                form.reset(); // Svuota i campi
+            })
+            .catch(error => {
+                // Errore
+                formMessage.textContent = 'Si è verificato un errore durante l\'invio. Riprova più tardi o scrivi direttamente via email.';
+                formMessage.className = 'mb-6 p-4 rounded-xl text-sm font-semibold bg-rose-50 text-rose-800 border border-rose-200';
+                formMessage.classList.remove('hidden');
+            })
+            .finally(() => {
+                // Ripristina il bottone
+                submitBtn.disabled = false;
+                submitBtn.textContent = 'Invia Messaggio';
+            });
+        });
+
+        // 3. Fetch dell'header e footer con sistema anti-cache e gestione del menu mobile dinamico
+        const cacheBuster = '?v=' + new Date().getTime();
+        
+        fetch('header.html' + cacheBuster)
+            .then(response => response.text())
+            .then(data => { document.getElementById('site-header').innerHTML = data; });
+
+        fetch('footer.html' + cacheBuster)
+            .then(response => response.text())
+            .then(data => { document.getElementById('site-footer').innerHTML = data; });
+    </script>
+
+</body>
+</html>
